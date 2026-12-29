@@ -1,0 +1,11 @@
+// Balance test: how long somebody stands on one leg and how quiet he is meanwhile. Seen from the front, so only swaying to the side counts.
+const med = l => { const s = [...l].sort((a, b) => a - b); return s[s.length >> 1]; }, RAD = 180 / Math.PI;
+export function balance(G, hz) {
+  const leg = f => f[23].distanceTo(f[25]) + f[25].distanceTo(f[27]) + f[24].distanceTo(f[26]) + f[26].distanceTo(f[28]), M = med(G.map(g => leg(g.w))) / med([...G.map(g => leg(g.b))].sort((a, b) => a - b).slice(Math.floor(G.length * .7))), n = G.length, X = { mitte: [], rumpf: [], becken: [], heben: [] };
+  for (const g of G) { const h = g.b[23].clone().add(g.b[24]).multiplyScalar(.5), s = g.b[11].clone().add(g.b[12]).multiplyScalar(.5), li = Math.sign(g.b[23].x - g.b[24].x) || 1; X.mitte.push(h.x * M * 100 * li); X.rumpf.push(Math.atan2((s.x - h.x) * li, s.y - h.y) * RAD); X.becken.push(Math.atan2(g.b[23].y - g.b[24].y, Math.abs(g.b[23].x - g.b[24].x)) * RAD); X.heben.push((g.b[27].y - g.b[28].y) * M * 100); }
+  // standing leg: the other ankle at least 7 cm higher; short dips up to .25 s do not count as a break
+  const z = X.heben.map(d => d > 7 ? 'r' : d < -7 ? 'l' : ''), luecke = Math.round(.25 * hz); for (let i = 1; i < n; i++) if (!z[i] && z[i - 1]) { let j = i; while (j < n && !z[j]) j++; if (j < n && j - i <= luecke && z[j] === z[i - 1]) for (; i < j; i++) z[i] = z[j]; }
+  const S = []; for (let i = 0; i < n;) { let j = i; while (j < n && z[j] === z[i]) j++; if (z[i] && j - i > hz) S.push([z[i], i, j - 1]); i = j; }
+  const von = s => { const L = S.filter(x => x[0] === s).sort((a, b) => (b[2] - b[1]) - (a[2] - a[1]))[0]; if (!L) return null; const [, a, b] = L, rand = Math.round(.4 * hz), A = Math.min(b, a + rand), B = Math.max(A + 1, b - rand), t = (k) => X[k].slice(A, B + 1), sp = l => { const q = [...l].sort((x, y) => x - y); return q[Math.floor(q.length * .975)] - q[Math.floor(q.length * .025)]; }, m = t('mitte'); let weg = 0; for (let i = 3; i < m.length; i += 3) weg += Math.abs(m[i] - m[i - 3]); return { a, b, zeit: (b - a) / hz, breite: sp(m), weg: weg / ((B - A) / hz), rumpf: sp(t('rumpf')), becken: med(t('becken')) * (s === 'l' ? 1 : -1), offen: b >= n - 2 }; };
+  return { X, l: von('l'), r: von('r'), hz, abschnitte: S };
+}

@@ -1,0 +1,28 @@
+// Equipment of the sixth group of new sports: handbikes. x = his left, y up, z forward; metres; the clip gives place and turn
+export default (T, stoff, d) => {
+  const V = (...p) => new T.Vector3(...p), stahl = () => stoff({ color: '#aeb6ba', roughness: .35, metalness: .7 }), schwarz = () => stoff({ color: '#23282b', roughness: .85 }), lack = f => stoff({ color: f || '#c9402f', roughness: .45 });
+  const stab = (g, a, b, r, m, r2 = r, n = 20) => { const u = V(...a), v = V(...b), q = new T.Mesh(new T.CylinderGeometry(r2, r, u.distanceTo(v), n), m); q.position.copy(u).add(v).multiplyScalar(.5); q.quaternion.setFromUnitVectors(V(0, 1, 0), v.sub(u).normalize()); g.add(q); return q; };
+  const kiste = (g, x, y, z, a, b, c, m, rx = 0) => { const q = new T.Mesh(new T.BoxGeometry(x, y, z), m); q.position.set(a, b, c); q.rotation.x = rx; g.add(q); return q; };
+  const rohr = (g, P, r, m, n = 60) => { const q = new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(P.map(p => V(...p)), false, 'catmullrom', .3), n, r, 14, false), m); g.add(q); return q; };
+  const ring = (g, r, dick, m, x = 0, n = 72) => { const q = new T.Mesh(new T.TorusGeometry(r, dick, 12, n), m); q.rotation.y = Math.PI / 2; q.position.x = x; g.add(q); return q; };
+  const polster = (g, b, l, a, e) => { const u = V(0, ...a), v = V(0, ...e), q = new T.Mesh(new T.BoxGeometry(b, u.distanceTo(v), .035), schwarz()); q.position.copy(u).add(v).multiplyScalar(.5); q.quaternion.setFromUnitVectors(V(0, 1, 0), v.sub(u).normalize()); g.add(q); };
+  return {
+    // wheel, axle along x
+    n10_rad: k => { const g = new T.Group(), r = k.r, s = stahl(); ring(g, r - .011, .011, schwarz()); ring(g, r - .029, .009, s); stab(g, [-.035, 0, 0], [.035, 0, 0], .022, s); const n = k.speichen || 24; for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, b = a + (i % 2 ? .5 : -.5), x = i % 4 < 2 ? .028 : -.028; stab(g, [x, .022 * Math.cos(b), .022 * Math.sin(b)], [0, (r - .032) * Math.cos(a), (r - .032) * Math.sin(a)], .0012, s, .0012, 6); } return g; },
+    // frame with seat, back rest and foot rests; origin on the ground under the hip. k.lehne: points (y, z) under the back, k.hinten: rear axle z, k.spur: half track, k.kopf: steering head (y, z)
+    n10_rahmen: k => { const g = new T.Group(), m = lack(k.farbe), s = stahl(), hr = k.r, hz = k.hinten, sp = k.spur, [ky, kz] = k.kopf;
+      stab(g, [-sp + .03, hr, hz], [sp - .03, hr, hz], .015, m);
+      for (const c of [-1, 1]) { const b = k.breit; if (!k.knie) { rohr(g, [[c * .17, hr, hz], [c * .19, .16, hz + .34], [c * .19, .10, -.05], [c * .15, .095, .20], [c * .06, .125, kz - .08], [c * .02, ky - .10, kz - .02]], .016, m, 80); stab(g, [c * .16, hr, hz], [c * .13, k.lehne[1][0] - .03, k.lehne[1][1] - .02], .012, m); }
+        else rohr(g, [[c * .17, hr, hz], [c * .19, .13, hz + .25], [c * .19, .115, .10], [c * .10, .16, kz - .18], [c * .02, ky - .12, kz - .02]], .016, m, 80);
+        for (const f of k.fuss) if (Math.sign(f[0]) === c) { const [x, y, z] = f; if (!k.knie) { rohr(g, [[c * .06, .13, kz - .07], [c * (Math.abs(x) + .088), y - .10, z - .30], [c * (Math.abs(x) + .088), y - .085, z - .04], [c * (Math.abs(x) + .045), y - .075, z + .035]], .010, m, 40); kiste(g, .105, .27, .012, x + c * .008, y - .050, z + .019, schwarz()).rotation.x = .49; kiste(g, .080, .012, .055, x + c * .006, y - .172, z - .068, schwarz()).rotation.x = .49; /* plate against the sole, small ledge under the heel */ } } }
+      polster(g, k.breit * 2, 0, k.lehne[0], k.lehne[1]); if (k.sitz) polster(g, k.breit * 2, 0, k.sitz[0], k.sitz[1]); if (k.kopfstuetze) { polster(g, .15, 0, k.kopfstuetze[0], k.kopfstuetze[1]); stab(g, [0, k.lehne[1][0] - .02, k.lehne[1][1]], [0, k.kopfstuetze[0][0] - .02, k.kopfstuetze[0][1]], .010, m); }
+      stab(g, [0, ky - .13, kz], [0, ky + .03, kz], .024, m); for (const c of k.quer || []) stab(g, [-.18, c[0], c[1]], [.18, c[0], c[1]], .012, m); return g; },
+    // steered part: fork, stay of the cranks, chain; origin in the steering head. k.rad: front axle (y, z), k.kurbel: crank axle (y, z), both from the head
+    n10_gabel: k => { const g = new T.Group(), m = lack(k.farbe), s = stahl(), [ry, rz] = k.rad, [cy, cz] = k.kurbel; for (const c of [-1, 1]) { stab(g, [c * .045, .02, .02], [c * .045, ry, rz], .012, m, .009); stab(g, [c * .028, .03, 0], [c * .028, cy - .01, cz], .012, m); } stab(g, [-.05, .02, .01], [.05, .02, .01], .016, m); stab(g, [-.05, cy, cz], [.05, cy, cz], .022, s); stab(g, [-.05, ry, rz], [.05, ry, rz], .010, s);
+      const w = Math.hypot(ry - cy, rz - cz), n = [-(rz - cz) / w, (ry - cy) / w]; for (const c of [-1, 1]) stab(g, [.058, cy + c * n[0] * .085, cz + c * n[1] * .085], [.058, ry + c * n[0] * .032, rz + c * n[1] * .032], .0035, schwarz(), .0035, 8); const z = ring(g, .032, .005, s, .058, 24); z.position.set(.058, ry, rz); return g; },
+    // cranks side by side, axle along x, arms along z
+    n10_kurbel: k => { const g = new T.Group(), s = stahl(), l = k.l, b = k.b; stab(g, [-b + .055, 0, 0], [b - .055, 0, 0], .010, s); ring(g, .085, .004, s, .058); for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; stab(g, [.058, 0, 0], [.058, .083 * Math.cos(a), .083 * Math.sin(a)], .005, s, .005, 8); } for (const c of [-1, 1]) { kiste(g, .012, .026, l + .02, c * (b - .055), 0, l / 2, s); stab(g, [c * (b - .055), 0, l], [c * (b - .005), 0, l], .007, s); } return g; },
+    // handle that turns on the end of the crank, length along y
+    n10_griff: k => { const g = new T.Group(); stab(g, [0, -.062, 0], [0, .062, 0], .0155, schwarz(), .0155); for (const c of [-1, 1]) stab(g, [0, c * .062, 0], [0, c * .068, 0], .021, stahl()); return g; },
+  };
+};

@@ -1,0 +1,37 @@
+// The overview of all sports: by kind, with a search that also finds single moves. Opens over the stage, so the bars never grow.
+const ARTEN = [
+  ['Ballsport', ['Fußball', 'Handball', 'Basketball', 'Rollstuhlbasketball', 'Volleyball', 'Sitzvolleyball', 'Beachvolleyball', 'Football', 'Australian Football', 'Rugby', 'Rollstuhlrugby', 'Wasserball', 'Goalball', 'Netball', 'Korbball', 'Faustball', 'Sepak Takraw', 'Ultimate', 'Bowling', 'Kegeln', 'Dodgeball', 'Flag Football', 'Roundnet']],
+  ['Schläger', ['Tennis', 'Tischtennis', 'Badminton', 'Squash', 'Racquetball', 'Padel', 'Pickleball', 'Golf', 'Baseball', 'Softball', 'Cricket', 'Feldhockey', 'Eishockey', 'Para-Eishockey', 'Floorball', 'Lacrosse', 'Hurling']],
+  ['Kampfsport', ['Boxen', 'Karate', 'Judo', 'Ju-Jitsu', 'Aikido', 'Sambo', 'Kabaddi', 'Kendo', 'Ringen', 'Taekwondo', 'Kickboxen', 'Muay Thai', 'MMA', 'Capoeira', 'Fechten', 'Brazilian Jiu-Jitsu', 'Sumo', 'Kung Fu', 'Armdrücken', 'Bauchtritt', 'Wrestling', 'Savate', 'Schwingen', 'Tai-Chi']],
+  ['Kraft und Beweglichkeit', ['Fitness', 'Functional Fitness', 'Gewichtheben', 'Calisthenics', 'Strongman', 'Tauziehen', 'Pilates', 'Dehnen', 'Bodybuilding', 'Highland Games', 'Holzfällen', 'Seilspringen']],
+  ['Laufen, Springen, Werfen', ['Sprint', 'Leichtathletik', 'Orientierungslauf', 'Triathlon', 'Rennrollstuhl', 'Parkour', 'Laufen', 'Gehen', 'Nordic Walking', 'Axtwerfen']],
+  ['Turnen, Tanz und Akrobatik', ['Turnen', 'Trampolin', 'Rhythmische Sportgymnastik', 'Cheerleading', 'Tanzen', 'Breaking', 'Yoga', 'Poledance', 'Klettern', 'Bouldern', 'Eisklettern', 'Ballett', 'Slackline', 'Hula-Hoop', 'Jonglieren']],
+  ['Wasser', ['Schwimmen', 'Wasserspringen', 'Synchronschwimmen', 'Rettungsschwimmen', 'Flossenschwimmen', 'Rudern', 'Drachenboot', 'Kanu', 'Kanuslalom', 'Rafting', 'Stand-up-Paddling', 'Surfen', 'Windsurfen', 'Kitesurfen', 'Wasserski', 'Segeln', 'Floß']],
+  ['Eis und Schnee', ['Ski alpin', 'Skilanglauf', 'Skibergsteigen', 'Biathlon', 'Skispringen', 'Freestyle-Ski', 'Snowboard', 'Eisschnelllauf', 'Shorttrack', 'Eiskunstlauf', 'Bob', 'Rodeln', 'Skeleton', 'Curling', 'Eisstockschießen']],
+  ['Rollen, Reiten, Motor', ['Radfahren', 'Handbike', 'Indoor Cycling', 'BMX', 'Mountainbike', 'Skateboard', 'Inlineskaten', 'Reiten', 'Motorsport', 'Motocross', 'Roller Derby']],
+  ['Zielen', ['Bogenschießen', 'Sportschießen', 'Boule', 'Boccia', 'Darts', 'Billard', 'Cornhole', 'Discgolf']]];
+export const bild = s => './a/bild/' + s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '_') + '.webp';
+const flach = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+import { zaehle, STUFEN } from './stand.js';
+import { FOLGT } from './folgt.js';
+/** sports still to come, by kind, without those that already have motions */
+export const folgen = daten => { const da = new Set(daten.map(x => x.sport)); return Object.entries(FOLGT).map(([n, l]) => [n, l.split(', ').filter(s => !da.has(s))]).filter(x => x[1].length); };
+export function kompendium({ daten, geh, akt }) {
+  const da = [...new Set(daten.map(x => x.sport))], arten = ARTEN.map(([n, l]) => [n, l.filter(x => da.includes(x))]).filter(x => x[1].length), rest = da.filter(x => !arten.some(a => a[1].includes(x))); if (rest.length) arten.push(['Weitere', rest]);
+  const d = document.createElement('dialog'); d.id = 'alle'; d.setAttribute('aria-label', 'Alle Sportarten'); d.innerHTML = '<div class="kopf"><input type="search" placeholder="Sportart oder Bewegung suchen" aria-label="Suchen" autocomplete="off" enterkeyhint="search"><button class="zu" aria-label="Schließen">✕</button></div><p class="bilanz"></p><div class="inhalt"><div class="korb"></div></div>'; document.body.append(d);
+  { const z = zaehle(daten.filter(x => x.art !== 'floss')); d.querySelector('.bilanz').innerHTML = [3, 2, 1].map(n => `<span><i class="stand ${STUFEN[n][0]}"></i><b>${z[n]} ${STUFEN[n][1]}</b> ${STUFEN[n][2]}</span>`).join(''); }
+  const feld = d.querySelector('input'), rolle = d.querySelector('.inhalt'), in_ = d.querySelector('.korb'), zahl = s => daten.filter(x => x.sport === s).length;
+  const knopf = (ziel, titel, neben, an) => { const b = document.createElement('button'); b.textContent = titel; b.dataset.z = ziel; if (an) b.classList.add('an'); if (neben) { const s = document.createElement('small'); s.textContent = neben; b.append(s); } return b; };
+  const kachel = s => { const b = knopf(s, '', '', akt().sport === s), i = new Image(), t = document.createElement('span'), z = document.createElement('small'); b.className += ' kachel'; i.alt = ''; i.width = 320; i.height = 240; i.loading = 'lazy'; i.decoding = 'async'; i.onerror = () => { i.style.visibility = 'hidden'; }; i.src = bild(s); t.textContent = s.replace('Synchronsch', 'Synchron\u00ADsch'); { const l = daten.filter(x => x.sport === s && x.art !== 'floss'), q = zaehle(l), p = document.createElement('i'); if (l.length) { p.className = 'ampel'; p.innerHTML = [3, 2, 1].filter(n => q[n]).map(n => `<b class="${STUFEN[n][0]}" style="flex:${q[n]}"></b>`).join(''); z.textContent = `${l.length} ${l.length === 1 ? 'Bewegung' : 'Bewegungen'}`; z.append(p); z.title = [3, 2, 1].map(n => `${q[n]} ${STUFEN[n][1]}`).join(', '); } } t.append(z); b.append(i, t); return b; };
+  const gruppe = (n, l) => { const g = document.createElement('section'), h = document.createElement('h3'), r = document.createElement('div'); h.textContent = n; r.append(...l); g.append(h, r); in_.append(g); };
+  const kommt = folgen(daten), chip = s => { const e = document.createElement('span'); e.className = 'folgt'; e.textContent = s; return e; };
+  const spaeter = l => { const e = document.createElement('details'), k = document.createElement('summary'), r = document.createElement('div'); k.textContent = `Coming Soon: ${l.length}`; r.append(...l.map(chip)); e.append(k, r); return e; };
+  const zeig = () => { const q = flach(feld.value.trim()); in_.innerHTML = ''; in_.classList.toggle('suche', !!q);
+    if (!q) { for (const [n, l] of arten) { gruppe(n, l.map(kachel)); const w = kommt.find(x => x[0] === n); if (w) in_.lastChild.append(spaeter(w[1])); } for (const [n, l] of kommt) if (!arten.some(a => a[0] === n)) { gruppe(n, []); in_.lastChild.append(spaeter(l)); } return; }
+    const S = da.filter(s => flach(s).includes(q)), B = daten.filter(x => q.split(/\s+/).every(w => flach(`${x.bewegung} ${x.sport} ${x.gruppe || ''}`).includes(w)) && flach(x.bewegung + ' ' + (x.gruppe || '')).includes(q.split(/\s+/).pop()));
+    if (S.length) gruppe('Sportarten', S.map(kachel)); if (B.length) gruppe('Bewegungen', B.slice(0, 60).map(x => knopf(x.key, x.bewegung, x.sport))); const W = kommt.flatMap(x => x[1]).filter(s => flach(s).includes(q)); if (W.length) gruppe('Coming Soon', W.map(chip)); if (!S.length && !B.length && !W.length) { const p = document.createElement('p'); p.textContent = `Nichts gefunden zu „${feld.value.trim()}“.`; in_.append(p); } };
+  feld.oninput = zeig; in_.onclick = e => { const b = e.target.closest('button'); if (b) { d.close(); geh(b.dataset.z); } }; d.querySelector('.zu').onclick = () => d.close(); d.onclick = e => { if (e.target === d) d.close(); };
+  feld.onkeydown = e => { if (e.key === 'Enter') in_.querySelector('button')?.click(); };
+  /** order of the sports for the bar */
+  const folge = arten.flatMap(a => a[1]).filter(s => da.includes(s)); return { folge, auf() { feld.value = ''; zeig(); d.showModal(); rolle.scrollTop = 0; document.activeElement?.blur(); } };
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Booca All Sports</title>
+<meta name="claude:search" content="Booca All Sports: Kompendium aller Sportarten mit einer 3D-Muskelfigur. Die helle Startseite zeigt einen Film, die Zahl der Sportarten, Bewegungen, eine Ampel zur Beleglage der Muskelwerte (Verified, Teilweise belegt, Berechnet) sowie alle Sportarten als Bilder. In der App führt die Figur jede Bewegung aus; arbeitende Muskeln leuchten rot, gedehnte blau, dazu Zeitlupe, freie Kamera, Haut- und Skelettansicht und Muskelstudien. Mit Fitness, Dehnen, Fußball, Kampfsport, Wasser- und Wintersport. Auch: Muskel-Atlas, Anatomie im Sport, Übungslexikon.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./schrift.css">
+<link rel="stylesheet" href="./stil.css">
+<script type="importmap">{"imports":{"three":"./lib/three.webgpu.min.js","three/webgpu":"./lib/three.webgpu.min.js","three/tsl":"./lib/three.tsl.min.js"}}</script></head>
+<body>
+<div id="start"><header><img id="slogo" src="./a/start/booca.webp" alt="Booca" width="900" height="198">
+<div id="stitel"><h1><span>All </span><span>Sports</span></h1><a href="https://www.booca.org/">booca.org</a></div>
+<video id="film" src="./a/start/film.mp4" poster="./a/start/film.jpg" muted loop autoplay playsinline aria-label="Muskelfigur bei verschiedenen Sportarten"></video><p id="gerade"></p></header>
+<section id="bereiche" aria-label="Bereiche">
+<button data-b="uebungen"><img src="./a/start/uebungen.webp" alt="" width="640" height="400"><b>Übungen</b><span>Alle Sportarten mit Muskeln, Zeitlupe und Studien</span></button>
+<button data-b="mocap"><img src="./a/start/mocap.webp" alt="" width="640" height="400"><b>Mocap</b><span>Film dich: Ganganalyse, Bewegung, Balance</span></button>
+</section>
+<section id="zahlen" aria-label="Stand"><p><b data-n="s">151</b>Sportarten</p><p><b data-n="b">1351</b>Bewegungen</p><p><b data-n="m">577</b>auf Studien gestützt</p><ul id="ampel" aria-label="Wie gut die Muskelwerte belegt sind"><li><i class="stand ja"></i><b data-n="v">90</b> Verified<small>genau diese Bewegung gemessen</small></li><li><i class="stand gelb"></i><b data-n="t">487</b> Teilweise belegt<small>Studien zu Teilen oder ähnlichen Bewegungen</small></li><li><i class="stand offen"></i><b data-n="o">774</b> Berechnet<small>aus Körpermodell und Anatomie</small></li></ul></section>
+<section id="wand" aria-label="Alle Sportarten"></section>
+<section id="folgt" aria-label="Coming Soon"></section>
+<section id="hinweis" aria-label="Hinweis"><h2>Gut zu wissen</h2>
+<p>Booca All Sports ist eine Grundlage für Animationen, Spiele, Präsentationen und zum Lernen. Es ist kein Medizinprodukt, kein Anatomieatlas und kein Scan eines echten Menschen. Jeder Körper ist anders. Bei Schmerzen, Verletzungen oder Krankheit hol dir ärztlichen Rat, bevor du trainierst.</p>
+<p><b>Mach es zu deinem:</b> Mit den MCP-Werkzeugen des Projekts kannst du Bewegungen und Muskelwerte mit deiner eigenen KI selbst feinjustieren.</p>
+<details><summary>Alle Hinweise</summary>
+<p><b>Figur.</b> Muskeln, Haut und Skelett sind ein vereinfachtes, künstlerisches 3D-Modell. Form, Lage und Größe der Muskeln können von echter Anatomie abweichen. Die Figuren stellen keine realen Personen dar.</p>
+<p><b>Muskelwerte.</b> Ein Teil stützt sich auf Studien, der Rest ist geschätzt oder berechnet. Die Ampel zeigt bei jeder Bewegung, was davon gilt. Alle Werte beschreiben einen Durchschnitt, nicht dich. Alter, Körperbau, Training, Technik und Gesundheit verändern sie.</p>
+<p><b>Gelenkwinkel.</b> Die Ampel gilt nur für die Muskelwerte. Die Bewegungen stammen zum Teil aus Aufnahmen, die meisten sind von Hand gebaut. Ihre Gelenkwinkel sind überwiegend nicht mit Messungen verglichen, und für viele Bewegungen gibt es keine Winkelstudie.</p><p><b>Kamera.</b> Ganganalyse und Balance sind Näherungen. Sie stellen keine Diagnose fest und eignen sich nicht als Grundlage für Behandlung, Einlagen, Gutachten oder Eignungstests.</p>
+<p><b>Keine Trainingsanleitung.</b> Viele gezeigte Bewegungen sind ohne Übung gefährlich, zum Beispiel Kampfsport, Akrobatik, schwere Gewichte und Motorsport. Fouls und harte Treffer werden erklärt, nicht empfohlen. Übe mit Fachleuten und auf eigene Verantwortung.</p>
+<p><b>Studien und Namen.</b> Studien, Verbände und Einrichtungen sind nur als Quelle genannt. Sie haben dieses Projekt weder geprüft noch empfohlen. Marken gehören ihren Inhabern.</p>
+<p><b>Anbieter.</b> Booca, Inc., 131 Continental Dr, Suite 305, Newark, DE 19713, USA. <a href="https://www.booca.org/impressum" target="_blank" rel="noopener">Impressum</a></p><p><b>Fremde Teile und Dank.</b> <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a> (MIT), <a href="https://github.com/google-ai-edge/mediapipe" target="_blank" rel="noopener">MediaPipe</a> von Google (Apache 2.0), Schriften Barlow und Archivo (SIL OFL), Grundkörper und Knochen: <a href="https://studio.blender.org" target="_blank" rel="noopener">Blender Studio</a> (CC0), Pferd: <a href="https://sketchfab.com/3d-models/free-horse-3d-model-e4ebd72418bb4256b04d0adca6324cdd" target="_blank" rel="noopener">„FREE Horse 3D model“</a> von DinoReplicas (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, verändert), Radfahrer: <a href="https://zenodo.org/records/10668611" target="_blank" rel="noopener">Kyriakou u. a. 2024</a> (CC BY 4.0, verändert). Bewegungsaufnahmen: <a href="http://mocap.cs.cmu.edu" target="_blank" rel="noopener">mocap.cs.cmu.edu</a>, gefördert durch NSF EIA-0196217.</p><p><b>Fehler und Haftung.</b> Trotz vieler Prüfungen können Bewegungen, Werte und Texte Fehler enthalten. Große Teile sind mit KI-Werkzeugen entstanden. Eine Gewähr für Richtigkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck gibt es nicht. Wer Inhalte nutzt oder verändert, prüft sie selbst für seinen Zweck. Die Haftung ist ausgeschlossen, soweit das Gesetz es erlaubt. Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit, für Schäden an Leben, Körper und Gesundheit und nach zwingendem Recht.</p>
+</details></section></div>
+<script>if (location.hash.length > 1 || /[?&](still|gl|rt)/.test(location.search)) document.getElementById('start').hidden = true;</script>
+<nav id="sport" aria-label="Sportart"></nav>
+<nav id="mnav" aria-label="Mocap" hidden></nav>
+<main id="buehne"><svg id="linien" aria-hidden="true"></svg><div id="marken" hidden></div><div id="schilder"></div>
+<header><h1 id="titel">Muskeln im Sport</h1><div id="gruppe" hidden></div><div id="unter"></div></header>
+<div id="wer" role="group" aria-label="Wessen Muskeln" hidden></div>
+<div id="blick" role="group" aria-label="Ansicht"></div>
+<aside id="karte" hidden><button id="kzu" aria-label="Schließen">✕</button><h2></h2><p class="lat"></p><p class="tut"></p><p class="wert"></p></aside>
+<div id="duname" hidden><span>Vorlage</span><span class="pro">Du</span></div><aside id="profi" hidden></aside><aside id="du" hidden></aside><aside id="moc" hidden></aside>
+<div id="lade"><b>Figur wird geladen</b><i><s></s></i></div></main>
+<footer><p id="satz"></p><div id="leiste"><button id="spiel" aria-label="Abspielen"></button><div id="zeit" role="slider" tabindex="0" aria-label="Zeitpunkt der Bewegung" aria-valuemin="0" aria-valuemax="100"><div id="ph"></div><u></u></div><div id="tempo" role="group" aria-label="Tempo"></div><button id="dauf" hidden>Filmen</button><button id="pauf" hidden>Profis</button><button id="qauf">Quellen</button></div></footer>
+<dialog id="quellen"><button id="qzu" aria-label="Schließen">✕</button><div></div></dialog>
+<script type="module" src="./js/app.js"></script>
+</body></html>
