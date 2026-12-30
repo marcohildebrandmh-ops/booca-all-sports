@@ -13,7 +13,7 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 
 ## Gallery
 
-**[See 1,451 of the motions](gallery/README.md)**, moving, sorted by sport. No installation needed. The pictures of the others follow. In the app all of them are there already.
+**[See 1,551 of the motions](gallery/README.md)**, moving, sorted by sport. No installation needed. The pictures of the others follow. In the app all of them are there already.
 
 <table>
 <tr>
