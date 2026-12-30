@@ -1,8 +1,8 @@
 # Flagged motions
 
-Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **843 motions in 223 sports have at least one place worth a look.** 1,085 have none.
+Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **838 motions in 223 sports have at least one place worth a look.** 1,090 have none.
 
-**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, those come first.
+**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, and there is none left.
 
 ## Take one
 
@@ -14,7 +14,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 ## The worst first
 
-- [ ] **Sambo, Hip Throw with Over-Back Grip** (`sa_wurf`): left forearm wrung the wrong way round, 284 degrees at 0.42 s
 - [ ] **Bobsleigh, Cornering** (`bob_fahrt`): left wrist bent 74 degrees sideways at 1.45 s, over the limit for 100 % of the time
 - [ ] **Weightlifting, Power Clean** (`gw_standumsetzen`): left wrist bent 63 degrees sideways at 2.23 s, over the limit for 58 % of the time
 - [ ] **Rowing, Double Sculls** (`ru_zweier`): right wrist bent 42 degrees sideways at 1.50 s, over the limit for 52 % of the time
@@ -22,23 +21,24 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 - [ ] **Weightlifting, Front Squat** (`gw_frontknie`): left wrist bent 60 degrees sideways at 2.80 s, over the limit for 100 % of the time
 - [ ] **Olympic Wrestling, Arm Drag** (`ri_armzug`): left elbow changes 44 degrees in one frame (51 to 6) at 0.85 s
 - [ ] **Weightlifting, Power Jerk** (`gw_ausstossen`): left wrist bent 61 degrees sideways at 0.92 s, over the limit for 52 % of the time
-- [ ] **Football (Soccer), Block Slide Tackle** (`zk_graetsche_vorn`): left forearm wrung the wrong way round, 330 degrees at 2.05 s
 - [ ] **Judo, Osoto-gari** (`osoto`): right wrist bent 61 degrees sideways at 0.80 s, over the limit for 23 % of the time
+- [ ] **Sambo, Hip Throw with Over-Back Grip** (`sa_wurf`): right wrist bent 69 degrees sideways at 0.15 s, over the limit for 17 % of the time
 - [ ] **Sailing, Roll Tack** (`se_rollwende`): right wrist bent 73 degrees sideways at 1.18 s, over the limit for 52 % of the time
 - [ ] **Judo, Tai-otoshi** (`ju_taiotoshi`): left wrist bent 60 degrees sideways at 0.00 s, over the limit for 40 % of the time
-- [ ] **Fitness, One-Arm Push-Up** (`fit_liege_ein`): right forearm wrung the wrong way round, 190 degrees at 3.00 s
 - [ ] **Wheelchair Rugby, Side Hit** (`wr_treffer`): left wrist bent 80 degrees sideways at 0.13 s, over the limit for 93 % of the time
-- [ ] **Football (Soccer), Diagonal Ball Under Pressure** (`fz_diagonal`): right forearm wrung the wrong way round, 211 degrees at 1.63 s
 - [ ] **Sailing, Jibe** (`se_halse`): left wrist bent 66 degrees sideways at 2.35 s, over the limit for 79 % of the time
-- [ ] **Football (Soccer), Cutback vs. Slide Tackle** (`fz_kappen`): right forearm wrung the wrong way round, 218 degrees at 1.60 s
 - [ ] **Ju-Jitsu, Straight Armbar Takedown** (`jj_armhebel`): right wrist bent 65 degrees sideways at 0.58 s, over the limit for 25 % of the time
 - [ ] **Skeleton, Cornering** (`skel_fahrt`): left wrist bent 76 degrees sideways at 0.72 s, over the limit for 100 % of the time
 - [ ] **Aikido, Shihonage** (`ai_shiho`): right wrist bent 76 degrees sideways at 1.67 s, over the limit for 27 % of the time
 - [ ] **Track and Field, Pole Vault** (`la_stab`): right wrist bent 55 degrees sideways at 1.13 s, over the limit for 27 % of the time
 - [ ] **Breaking, Baby Freeze** (`br_babyfreeze`): left wrist bent 97 degrees up/down at 2.02 s, over the limit for 69 % of the time
 - [ ] **Pole Dance, Invert** (`po_invert`): right wrist bent 54 degrees sideways at 6.03 s, over the limit for 76 % of the time
-- [ ] **Football (Soccer), Hurdling the Slide Tackle** (`fz_springen`): left forearm wrung the wrong way round, 212 degrees at 1.83 s
 - [ ] **Golf, Bunker Shot** (`go_bunker`): left wrist bent 64 degrees sideways at 0.27 s, over the limit for 95 % of the time
+- [ ] **Rugby, Scrum** (`rb_gedraenge`): right foot slides about 12 cm while it stands (1.00 to 2.50 s) at 1.00 s
+- [ ] **Sumo, Oshi-dashi** (`su_tachiai`): right foot slides about 9 cm while it stands (3.13 to 3.35 s) at 3.13 s
+- [ ] **Lacrosse, Face-Off** (`lx_faceoff`): left wrist bent 50 degrees sideways at 1.30 s, over the limit for 31 % of the time
+- [ ] **Functional Fitness, Rope Climb** (`ff_seil`): right wrist bent 71 degrees sideways at 1.67 s, over the limit for 100 % of the time
+- [ ] **Field Hockey, Slap Hit** (`fh_schrubben`): right wrist bent 79 degrees sideways at 1.30 s, over the limit for 51 % of the time
 
 ## By sport
 
@@ -447,7 +447,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 ### Fitness
 
-- [ ] **One-Arm Push-Up** (`fit_liege_ein`): right forearm wrung the wrong way round, 190 degrees at 3.00 s; right wrist bent 44 degrees sideways at 1.60 s, over the limit for 58 % of the time; right wrist bent 82 degrees up/down at 0.00 s, over the limit for 29 % of the time
 - [ ] **Archer Push-Up** (`fit_liege_bogen`): left wrist bent 86 degrees up/down at 4.33 s, over the limit for 63 % of the time; right wrist bent 83 degrees up/down at 2.25 s, over the limit for 65 % of the time; left foot slides about 7 cm while it stands (0.00 to 5.00 s) at 0.00 s; left wrist bent 46 degrees sideways at 3.85 s, over the limit for 31 % of the time; and 1 more
 - [ ] **Plank Shoulder Tap** (`fit_schultertippen`): right wrist bent 83 degrees up/down at 1.90 s, over the limit for 75 % of the time; left wrist bent 83 degrees up/down at 0.30 s, over the limit for 74 % of the time; left foot slides about 14 cm while it stands (0.00 to 2.20 s) at 0.00 s; right foot slides about 14 cm while it stands (0.00 to 2.20 s) at 0.00 s
 - [ ] **Bird Dog** (`fit_birddog`): left wrist bent 88 degrees up/down at 0.00 s, over the limit for 65 % of the time; right wrist bent 88 degrees up/down at 0.00 s, over the limit for 65 % of the time; right foot slides about 10 cm while it stands (0.00 to 3.00 s) at 0.00 s; left foot slides about 7 cm while it stands (2.30 to 5.20 s) at 2.30 s (2 times)
@@ -472,6 +471,7 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 - [ ] **Bear Crawl** (`fit_baerengang`): right wrist bent 89 degrees up/down at 0.77 s, over the limit for 43 % of the time; left wrist bent 89 degrees up/down at 0.15 s, over the limit for 41 % of the time
 - [ ] **Plank Pull-Through** (`fit_durchziehen`): left foot slides about 15 cm while it stands (0.00 to 3.00 s) at 0.00 s; right foot slides about 15 cm while it stands (0.00 to 3.00 s) at 0.00 s
 - [ ] **Inchworm** (`fit_raupe`): right wrist bent 91 degrees up/down at 2.67 s, over the limit for 40 % of the time; left wrist bent 89 degrees up/down at 3.18 s, over the limit for 33 % of the time
+- [ ] **One-Arm Push-Up** (`fit_liege_ein`): right wrist bent 83 degrees up/down at 0.00 s, over the limit for 29 % of the time; the loop does not close: 4 degrees between the last and the first picture at 3.40 s; forearm in trunk or leg right 4.4 cm at 1.07 s
 - [ ] **Stability Ball Skier** (`fit_ball_ski`): left wrist bent 84 degrees up/down at 1.73 s, over the limit for 44 % of the time; right wrist bent 84 degrees up/down at 1.77 s, over the limit for 44 % of the time
 - [ ] **Renegade Row** (`fit_renegade`): right foot slides about 9 cm while it stands (1.37 to 3.80 s) at 1.37 s; left foot slides about 7 cm while it stands (0.00 to 3.80 s) at 0.00 s
 - [ ] **Incline Push-Up** (`fit_liege_schraeg`): left wrist bent 79 degrees up/down at 2.42 s, over the limit for 53 % of the time; right wrist bent 79 degrees up/down at 2.42 s, over the limit for 53 % of the time
@@ -583,15 +583,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 ### Football (Soccer)
 
-- [ ] **Block Slide Tackle** (`zk_graetsche_vorn`): left forearm wrung the wrong way round, 330 degrees at 2.05 s; forearm left of the woman: 21 % of the skin out of shape at 2.60 s (usual up to 7 %); forearm left of the man: 19 % of the skin out of shape at 2.80 s (usual up to 8 %); hand in thigh left 4.0 cm at 0.87 s
-- [ ] **Diagonal Ball Under Pressure** (`fz_diagonal`): right forearm wrung the wrong way round, 211 degrees at 1.63 s; left wrist bent 49 degrees sideways at 0.62 s, over the limit for 15 % of the time; right wrist bent 48 degrees sideways at 0.63 s, over the limit for 17 % of the time
-- [ ] **Cutback vs. Slide Tackle** (`fz_kappen`): right forearm wrung the wrong way round, 218 degrees at 1.60 s; lower legs in each other 6.0 cm at 1.58 s; thigh and shin in each other 4.1 cm at 1.60 s
-- [ ] **Hurdling the Slide Tackle** (`fz_springen`): left forearm wrung the wrong way round, 212 degrees at 1.83 s; hand in thigh left 4.0 cm at 0.87 s
-- [ ] **Shot Block** (`zk_schussblock`): right forearm wrung the wrong way round, 211 degrees at 1.72 s
-- [ ] **Full-Sprint Side Slide Tackle** (`fz_einholen`): right forearm wrung the wrong way round, 212 degrees at 1.85 s
-- [ ] **Blocking a Cross** (`fz_flanke_block`): right forearm wrung the wrong way round, 222 degrees at 1.73 s
-- [ ] **Sliding Through-Ball Interception** (`fz_steilpass`): right forearm wrung the wrong way round, 212 degrees at 1.90 s
-- [ ] **Last-Ditch Sliding Block** (`fz_schuss_abgraetschen`): right forearm wrung the wrong way round, 212 degrees at 1.63 s
 - [ ] **Low Dive and Roll** (`ft_abrollen`): left wrist bent 63 degrees sideways at 1.68 s, over the limit for 41 % of the time; forearm in trunk or leg left 10.5 cm at 2.22 s; right wrist bent 47 degrees sideways at 1.37 s, over the limit for 25 % of the time; in the air from 0.63 to 1.47 s, but the body falls with -1.6 instead of 9.8 m/s2 at 0.63 s; and 2 more
 - [ ] **Smothering the Ball** (`ft_boden`): right wrist bent 65 degrees sideways at 0.82 s, over the limit for 74 % of the time; left wrist bent 64 degrees sideways at 0.82 s, over the limit for 74 % of the time; right foot slides about 9 cm while it stands (0.00 to 0.55 s) at 0.00 s; in the air from 1.98 to 2.52 s, but the body falls with 0.0 instead of 9.8 m/s2 at 1.98 s
 - [ ] **Block, Arms Behind Back** (`fm_haende`): left wrist bent 43 degrees sideways at 1.15 s, over the limit for 75 % of the time; right wrist bent 41 degrees sideways at 1.12 s, over the limit for 72 % of the time; hand in trunk or head left 9.2 cm at 0.47 s; hand in trunk or head right 8.5 cm at 0.47 s
@@ -615,6 +606,7 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 - [ ] **Punch** (`tw_faust`): left wrist bent 54 degrees sideways at 0.88 s, over the limit for 17 % of the time; right wrist bent 53 degrees sideways at 0.88 s, over the limit for 17 % of the time
 - [ ] **Scoop Pickup** (`tw_aufnehmen`): left foot slides about 10 cm while it stands (0.68 to 1.53 s) at 0.68 s; forearm in trunk or leg right 5.8 cm at 1.25 s
 - [ ] **Getting Up After a Slide** (`zk_auf_graetsche`): left wrist bent 89 degrees up/down at 0.12 s, over the limit for 28 % of the time; in the air from 1.25 to 1.57 s, but the body falls with 0.4 instead of 9.8 m/s2 at 1.25 s
+- [ ] **Diagonal Ball Under Pressure** (`fz_diagonal`): left wrist bent 49 degrees sideways at 0.62 s, over the limit for 15 % of the time; right wrist bent 47 degrees sideways at 0.63 s, over the limit for 17 % of the time
 - [ ] **Keeper-Striker Collision** (`fz_tw_zusammenstoss`): right wrist bent 49 degrees sideways at 1.80 s, over the limit for 34 % of the time; right wrist bent 80 degrees up/down at 1.23 s, over the limit for 11 % of the time
 - [ ] **Hold-Up Play** (`fm_schirmen`): left wrist bent 58 degrees sideways at 1.20 s, over the limit for 93 % of the time
 - [ ] **Slide Tackle from Behind** (`zk_graetsche_hinten`): left foot slides about 7 cm while it stands (2.65 to 3.25 s) at 2.65 s; forearm in trunk or leg right 4.0 cm at 2.95 s
@@ -628,8 +620,10 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 - [ ] **Fall and Get Up** (`la_sturz`): forearm in trunk or leg right 5.5 cm at 3.23 s; in the air from 0.45 to 0.88 s, but the body falls with 3.5 instead of 9.8 m/s2 at 0.45 s
 - [ ] **Low Cross** (`fp_hereingabe`): hand in thigh right 6.6 cm at 0.45 s; hand in trunk or head left 4.1 cm at 0.43 s
 - [ ] **Side Volley** (`seitfall`): lower legs in each other 5.6 cm at 0.33 s; thigh and shin in each other 4.6 cm at 0.30 s
+- [ ] **Cutback vs. Slide Tackle** (`fz_kappen`): lower legs in each other 6.0 cm at 1.58 s; thigh and shin in each other 4.1 cm at 1.60 s
 - [ ] **Inside Cut** (`fk_kappen`): lower legs in each other 6.0 cm at 1.58 s; thigh and shin in each other 4.1 cm at 1.60 s
 - [ ] **Knuckleball Free Kick** (`bg_freistoss`): in the air from 1.50 to 1.78 s, but the body falls with 1.1 instead of 9.8 m/s2 at 1.50 s; lower legs in each other 4.0 cm at 2.53 s
+- [ ] **Block Slide Tackle** (`zk_graetsche_vorn`): body 2.8 cm in the floor at 1.82 s; hand in thigh left 4.0 cm at 0.87 s
 - [ ] **Sprint Duel and Cross** (`fz_laufduell`): hand in trunk or head left 4.4 cm at 0.17 s; arms of B in arms of A 4.0 cm at 0.15 s
 - [ ] **Sliding Shot** (`fx_graetsche`): left wrist bent 87 degrees up/down at 1.28 s, over the limit for 52 % of the time
 - [ ] **Shirt Pull** (`trikot`): left wrist bent 61 degrees sideways at 0.70 s, over the limit for 18 % of the time
@@ -674,6 +668,7 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 - [ ] **Cruyff Turn** (`tr_cruyff`): lower legs in each other 4.6 cm at 1.17 s
 - [ ] **Rabona** (`tr_rabona`): lower legs in each other 4.5 cm at 1.00 s
 - [ ] **Arm Hold** (`zk_armhalten`): arms of B in arms of A 4.5 cm at 1.33 s
+- [ ] **Hurdling the Slide Tackle** (`fz_springen`): hand in thigh left 4.0 cm at 0.87 s
 - [ ] **Hook Slide Tackle** (`zk_graetsche_seite`): hand in thigh left 4.0 cm at 0.87 s
 - [ ] **Shot on the Turn** (`fx_drehschuss`): lower legs in each other 4.0 cm at 0.23 s
 
@@ -1176,7 +1171,7 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 ### Sambo
 
-- [ ] **Hip Throw with Over-Back Grip** (`sa_wurf`): left forearm wrung the wrong way round, 284 degrees at 0.42 s; right wrist bent 69 degrees sideways at 0.15 s, over the limit for 17 % of the time; left wrist bent 63 degrees sideways at 1.52 s, over the limit for 28 % of the time; left wrist bent 63 degrees sideways at 0.10 s, over the limit for 17 % of the time; and 8 more
+- [ ] **Hip Throw with Over-Back Grip** (`sa_wurf`): right wrist bent 69 degrees sideways at 0.15 s, over the limit for 17 % of the time; left wrist bent 63 degrees sideways at 1.52 s, over the limit for 28 % of the time; left wrist bent 63 degrees sideways at 0.10 s, over the limit for 17 % of the time; forearm in head right 5.3 cm at 1.22 s; and 6 more
 - [ ] **Kneebar** (`sa_kniehebel`): left wrist bent 44 degrees sideways at 4.00 s, over the limit for 100 % of the time; body 8.0 cm in the floor at 3.42 s (2 times); upper arm/shoulder left of the man: 24 % of the skin out of shape at 0.20 s (usual up to 16 %); body 6.0 cm in the floor at 0.98 s (8 times); and 1 more
 - [ ] **Achilles Lock** (`sa_fusshebel`): left wrist bent 73 degrees sideways at 4.20 s, over the limit for 29 % of the time; right wrist bent 48 degrees sideways at 4.17 s, over the limit for 15 % of the time
 

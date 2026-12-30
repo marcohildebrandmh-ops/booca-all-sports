@@ -63,7 +63,7 @@ def main():
 
 Plain math looked at all {len(R):,} motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **{len(L)} motions in {len(sports)} sports have at least one place worth a look.** {len(R) - len(L):,} have none.
 
-**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, those come first.
+**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. {'Only a wrung forearm is always a fault, those come first.' if any('wrung' in q for _, _, f in L for _, q in f) else 'Only a wrung forearm is always a fault, and there is none left.'}
 
 ## Take one
 
