@@ -136,6 +136,14 @@ pip install -r studio/requirements.txt
 
 Then open the folder with Claude Code; it finds the tools and the skill by itself. Pictures also need Node.js and Playwright. All steps, other programs and the way without MCP: [studio/README.md](studio/README.md).
 
+**The motion gauntlet.** Want more than one motion, or want it really finished? The skill [motion-gauntlet](.claude/skills/motion-gauntlet/SKILL.md) is the loop all 577 motions of version 1.1 went through: build, measure, look, let an independent examiner take it apart, repair, again, until nothing is left. It brings the checks that found our own faults and what we learned on the way:
+
+```bash
+python3 tools/check.py all kniebeuge
+```
+
+It measures bent wrists, wrung forearms, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
+
 ### Use the football clips in your game
 
 1. Take `export/fussball.glb` and `export/fussball.clips.json`.
