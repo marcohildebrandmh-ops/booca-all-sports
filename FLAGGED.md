@@ -1,6 +1,6 @@
 # Flagged motions
 
-Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **837 motions in 223 sports have at least one place worth a look.** 1,091 have none.
+Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **835 motions in 222 sports have at least one place worth a look.** 1,093 have none.
 
 **A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, and there is none left.
 
@@ -180,7 +180,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 - [ ] **Uphill Skating** (`bi_skating`): left wrist bent 66 degrees sideways at 0.33 s, over the limit for 65 % of the time; right wrist bent 64 degrees sideways at 0.48 s, over the limit for 62 % of the time; in the air from 0.63 to 0.90 s, but the body falls with 3.0 instead of 9.8 m/s2 at 0.63 s (2 times)
 - [ ] **Getting into Prone Position** (`bi_anschlag`): right wrist bent 62 degrees sideways at 1.08 s, over the limit for 59 % of the time; left wrist bent 50 degrees sideways at 3.02 s, over the limit for 18 % of the time; in the air from 2.62 to 3.17 s, but the body falls with 1.5 instead of 9.8 m/s2 at 2.62 s; body 4.0 cm in the floor at 3.50 s (5 times)
-- [ ] **Prone Shooting** (`bi_liegend`): right wrist bent 50 degrees sideways at 4.67 s, over the limit for 26 % of the time; in the air from 0.00 to 5.02 s, but the body falls with -0.0 instead of 9.8 m/s2 at 0.00 s; body 3.5 cm in the floor at 1.77 s (5 times)
 
 ### Billiards
 
@@ -1191,10 +1190,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 ### Sheaf Toss
 
 - [ ] **Spearing the Sheaf** (`r84gh_aufnehmen`): right foot slides about 6 cm while it stands (0.00 to 2.78 s) at 0.00 s
-
-### Shooting
-
-- [ ] **Skeet** (`sz_skeet`): left wrist bent 51 degrees sideways at 2.73 s, over the limit for 100 % of the time
 
 ### Short Track
 

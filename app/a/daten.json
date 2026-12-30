@@ -587007,8 +587007,8 @@
 "nr": "",
 "cam": [
 -55,
-10,
-3.4
+14,
+4.0
 ],
 "berechnet": true,
 "spiel": "",
@@ -587022,76 +587022,76 @@
 4
 ],
 "nacken": [
-15,
-20
+19,
+16
 ],
 "trapez": [
-18,
+26,
 24
 ],
 "latissimus": [
-13,
-14
+23,
+29
 ],
 "delta_v": [
-10,
-10
+18,
+12
 ],
 "delta_s": [
-8,
-15
+13,
+10
 ],
 "delta_h": [
-8,
-11
+9,
+9
 ],
 "rotatoren": [
-12,
-20
+21,
+14
 ],
 "brust": [
-12,
+14,
 12
 ],
 "serratus": [
-20,
+25,
 22
 ],
 "bizeps": [
-9,
-16
+13,
+15
 ],
 "trizeps": [
-12,
-19
+15,
+20
 ],
 "unterarm_b": [
-16,
+17,
 16
 ],
 "unterarm_s": [
 13,
-15
+13
 ],
 "bauch": [
 11,
 11
 ],
 "schraeg": [
-15,
-15
+21,
+17
 ],
 "strecker": [
 12,
 12
 ],
 "gluteus": [
-13,
-13
+19,
+16
 ],
 "glut_med": [
-14,
-14
+17,
+16
 ],
 "hueftbeuger": [
 11,
@@ -587099,23 +587099,23 @@
 ],
 "quadrizeps": [
 12,
-12
+13
 ],
 "adduktoren": [
-10,
-10
+11,
+11
 ],
 "hamstrings": [
-15,
-15
+17,
+19
 ],
 "wade": [
 14,
 14
 ],
 "schienbein": [
-14,
-15
+12,
+13
 ]
 }
 },
@@ -587128,76 +587128,76 @@
 4
 ],
 "nacken": [
-15,
-20
+19,
+15
 ],
 "trapez": [
-18,
+26,
 24
 ],
 "latissimus": [
-13,
-13
+23,
+28
 ],
 "delta_v": [
-10,
-10
-],
-"delta_s": [
-8,
-15
-],
-"delta_h": [
-8,
+18,
 11
 ],
+"delta_s": [
+13,
+9
+],
+"delta_h": [
+9,
+9
+],
 "rotatoren": [
-12,
-21
+21,
+14
 ],
 "brust": [
-12,
+14,
 12
 ],
 "serratus": [
-20,
-22
+25,
+21
 ],
 "bizeps": [
-9,
-16
+13,
+15
 ],
 "trizeps": [
-12,
-19
+15,
+20
 ],
 "unterarm_b": [
-16,
+17,
 16
 ],
 "unterarm_s": [
 13,
-15
+13
 ],
 "bauch": [
 11,
 11
 ],
 "schraeg": [
-15,
-15
+21,
+17
 ],
 "strecker": [
 12,
 12
 ],
 "gluteus": [
-13,
-13
+19,
+16
 ],
 "glut_med": [
-14,
-14
+17,
+16
 ],
 "hueftbeuger": [
 11,
@@ -587205,23 +587205,23 @@
 ],
 "quadrizeps": [
 12,
-12
+13
 ],
 "adduktoren": [
-10,
-10
+11,
+11
 ],
 "hamstrings": [
-15,
-15
+17,
+19
 ],
 "wade": [
 14,
 14
 ],
 "schienbein": [
-14,
-15
+12,
+13
 ]
 }
 },
@@ -587235,75 +587235,75 @@
 ],
 "nacken": [
 19,
-20
+16
 ],
 "trapez": [
-20,
+26,
 24
 ],
 "latissimus": [
-13,
-14
+23,
+29
 ],
 "delta_v": [
-11,
-11
+19,
+12
 ],
 "delta_s": [
-9,
-15
+13,
+10
 ],
 "delta_h": [
 9,
-11
+9
 ],
 "rotatoren": [
-20,
-21
+21,
+14
 ],
 "brust": [
-12,
+14,
 12
 ],
 "serratus": [
-21,
-23
+26,
+22
 ],
 "bizeps": [
-25,
-16
+13,
+15
 ],
 "trizeps": [
-13,
-19
+15,
+20
 ],
 "unterarm_b": [
-25,
+17,
 16
 ],
 "unterarm_s": [
-15,
-15
+13,
+13
 ],
 "bauch": [
 11,
 11
 ],
 "schraeg": [
-16,
-16
+21,
+17
 ],
 "strecker": [
-12,
+13,
 12
 ],
 "gluteus": [
-14,
-13
+19,
+16
 ],
 "glut_med": [
-14,
-14
+17,
+16
 ],
 "hueftbeuger": [
 11,
@@ -587311,23 +587311,23 @@
 ],
 "quadrizeps": [
 12,
-12
+13
 ],
 "adduktoren": [
-10,
-10
+11,
+11
 ],
 "hamstrings": [
-15,
-16
+17,
+19
 ],
 "wade": [
-15,
-15
+14,
+14
 ],
 "schienbein": [
-14,
-15
+12,
+13
 ]
 }
 },
@@ -587340,76 +587340,76 @@
 4
 ],
 "nacken": [
-21,
-20
+18,
+15
 ],
 "trapez": [
-21,
-25
+24,
+24
 ],
 "latissimus": [
-14,
-15
+21,
+30
 ],
 "delta_v": [
 17,
-11
+12
 ],
 "delta_s": [
-9,
-16
+12,
+9
 ],
 "delta_h": [
 9,
-11
+9
 ],
 "rotatoren": [
-22,
-21
+20,
+14
 ],
 "brust": [
-12,
-13
+14,
+12
 ],
 "serratus": [
-24,
-23
+25,
+22
 ],
 "bizeps": [
-29,
-16
+15,
+15
 ],
 "trizeps": [
 14,
 20
 ],
 "unterarm_b": [
-31,
+17,
 16
 ],
 "unterarm_s": [
-18,
-16
+13,
+13
 ],
 "bauch": [
 11,
 11
 ],
 "schraeg": [
-16,
-16
+22,
+17
 ],
 "strecker": [
-12,
+13,
 12
 ],
 "gluteus": [
-14,
-14
+18,
+15
 ],
 "glut_med": [
-15,
-14
+16,
+16
 ],
 "hueftbeuger": [
 11,
@@ -587420,20 +587420,20 @@
 12
 ],
 "adduktoren": [
-10,
-10
+11,
+11
 ],
 "hamstrings": [
-16,
-16
+17,
+19
 ],
 "wade": [
-15,
-15
+14,
+14
 ],
 "schienbein": [
-15,
-15
+12,
+13
 ]
 }
 },
@@ -587447,75 +587447,75 @@
 ],
 "nacken": [
 19,
-20
+15
 ],
 "trapez": [
-20,
+26,
 24
 ],
 "latissimus": [
-14,
-14
+23,
+28
 ],
 "delta_v": [
-15,
+18,
 11
 ],
 "delta_s": [
-8,
-15
+13,
+9
 ],
 "delta_h": [
 9,
-11
+9
 ],
 "rotatoren": [
-20,
-21
+21,
+14
 ],
 "brust": [
-12,
-13
+14,
+12
 ],
 "serratus": [
-23,
-23
+25,
+21
 ],
 "bizeps": [
-26,
-16
+13,
+15
 ],
 "trizeps": [
-13,
-19
+15,
+20
 ],
 "unterarm_b": [
-27,
+17,
 16
 ],
 "unterarm_s": [
-16,
-15
+13,
+13
 ],
 "bauch": [
 11,
 11
 ],
 "schraeg": [
-16,
-16
+21,
+17
 ],
 "strecker": [
 12,
 12
 ],
 "gluteus": [
-14,
-14
+19,
+16
 ],
 "glut_med": [
-15,
-14
+17,
+16
 ],
 "hueftbeuger": [
 11,
@@ -587523,23 +587523,23 @@
 ],
 "quadrizeps": [
 12,
-12
+13
 ],
 "adduktoren": [
-10,
-10
+11,
+11
 ],
 "hamstrings": [
-16,
-16
+17,
+19
 ],
 "wade": [
-15,
-15
+14,
+14
 ],
 "schienbein": [
-15,
-15
+12,
+13
 ]
 }
 }
@@ -588078,96 +588078,96 @@
 4
 ],
 "nacken": [
-27,
-20
-],
-"trapez": [
-35,
-24
-],
-"latissimus": [
-34,
+21,
 17
 ],
+"trapez": [
+26,
+22
+],
+"latissimus": [
+16,
+19
+],
 "delta_v": [
-39,
-25
+24,
+23
 ],
 "delta_s": [
-25,
-15
+17,
+10
 ],
 "delta_h": [
 10,
 10
 ],
 "rotatoren": [
-16,
-15
+19,
+14
 ],
 "brust": [
 13,
-19
+23
 ],
 "serratus": [
-37,
-30
-],
-"bizeps": [
-13,
-12
-],
-"trizeps": [
-26,
+29,
 28
 ],
-"unterarm_b": [
-18,
-18
+"bizeps": [
+12,
+11
 ],
-"unterarm_s": [
-17,
-19
-],
-"bauch": [
-23,
-24
-],
-"schraeg": [
-27,
-25
-],
-"strecker": [
-15,
-15
-],
-"gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
+"trizeps": [
+19,
 16
 ],
-"hueftbeuger": [
-23,
-25
-],
-"quadrizeps": [
+"unterarm_b": [
 17,
+17
+],
+"unterarm_s": [
+14,
+14
+],
+"bauch": [
+12,
+12
+],
+"schraeg": [
+31,
+20
+],
+"strecker": [
+22,
+16
+],
+"gluteus": [
+16,
+22
+],
+"glut_med": [
+21,
 18
 ],
-"adduktoren": [
+"hueftbeuger": [
+32,
+18
+],
+"quadrizeps": [
 21,
-17
+20
+],
+"adduktoren": [
+13,
+24
 ],
 "hamstrings": [
 16,
-17
+18
 ],
 "wade": [
-39,
-31
+33,
+30
 ],
 "schienbein": [
 13,
@@ -588184,96 +588184,96 @@
 4
 ],
 "nacken": [
-26,
-21
-],
-"trapez": [
-34,
-25
-],
-"latissimus": [
-34,
+21,
 17
 ],
+"trapez": [
+25,
+22
+],
+"latissimus": [
+16,
+19
+],
 "delta_v": [
-39,
-25
+24,
+23
 ],
 "delta_s": [
-24,
-16
+16,
+10
 ],
 "delta_h": [
 10,
 10
 ],
 "rotatoren": [
-16,
-15
+19,
+14
 ],
 "brust": [
 13,
-19
-],
-"serratus": [
-37,
-30
-],
-"bizeps": [
-13,
-12
-],
-"trizeps": [
-26,
-28
-],
-"unterarm_b": [
-18,
-18
-],
-"unterarm_s": [
-17,
-19
-],
-"bauch": [
-22,
 23
 ],
-"schraeg": [
-26,
-24
+"serratus": [
+29,
+28
 ],
-"strecker": [
-15,
-15
+"bizeps": [
+12,
+11
 ],
-"gluteus": [
+"trizeps": [
+19,
+16
+],
+"unterarm_b": [
 17,
 17
 ],
-"glut_med": [
-17,
+"unterarm_s": [
+14,
+14
+],
+"bauch": [
+12,
+12
+],
+"schraeg": [
+30,
+20
+],
+"strecker": [
+22,
 16
 ],
-"hueftbeuger": [
-23,
-25
+"gluteus": [
+16,
+22
 ],
-"quadrizeps": [
-17,
+"glut_med": [
+21,
 18
 ],
-"adduktoren": [
+"hueftbeuger": [
+31,
+18
+],
+"quadrizeps": [
 21,
-16
+19
+],
+"adduktoren": [
+13,
+24
 ],
 "hamstrings": [
 16,
-17
+18
 ],
 "wade": [
-37,
-31
+32,
+30
 ],
 "schienbein": [
 13,
@@ -588290,96 +588290,96 @@
 4
 ],
 "nacken": [
+21,
+16
+],
+"trapez": [
 26,
 21
 ],
-"trapez": [
-34,
-25
-],
 "latissimus": [
-34,
-17
+16,
+19
 ],
 "delta_v": [
-41,
-25
+24,
+23
 ],
 "delta_s": [
-24,
-16
+16,
+9
 ],
 "delta_h": [
 10,
-11
+10
 ],
 "rotatoren": [
-16,
-15
+21,
+14
 ],
 "brust": [
 13,
-20
+23
 ],
 "serratus": [
-38,
-30
+29,
+28
 ],
 "bizeps": [
-14,
-12
+12,
+11
 ],
 "trizeps": [
-28,
-29
-],
-"unterarm_b": [
-18,
-18
-],
-"unterarm_s": [
-17,
-19
-],
-"bauch": [
-22,
-23
-],
-"schraeg": [
-28,
-23
-],
-"strecker": [
-15,
-15
-],
-"gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
+19,
 16
 ],
+"unterarm_b": [
+17,
+17
+],
+"unterarm_s": [
+14,
+14
+],
+"bauch": [
+12,
+12
+],
+"schraeg": [
+31,
+20
+],
+"strecker": [
+22,
+16
+],
+"gluteus": [
+16,
+22
+],
+"glut_med": [
+20,
+18
+],
 "hueftbeuger": [
-24,
-25
+31,
+18
 ],
 "quadrizeps": [
-16,
-17
+21,
+18
 ],
 "adduktoren": [
-21,
-17
+13,
+24
 ],
 "hamstrings": [
 16,
-17
+18
 ],
 "wade": [
-38,
-32
+33,
+31
 ],
 "schienbein": [
 13,
@@ -588396,100 +588396,100 @@
 4
 ],
 "nacken": [
-26,
-21
+19,
+16
 ],
 "trapez": [
-37,
-25
+24,
+21
 ],
 "latissimus": [
-34,
-17
+16,
+19
 ],
 "delta_v": [
-40,
-25
+23,
+23
 ],
 "delta_s": [
-23,
-16
+13,
+9
 ],
 "delta_h": [
 10,
-11
+10
 ],
 "rotatoren": [
-33,
-15
+24,
+14
 ],
 "brust": [
 13,
-20
-],
-"serratus": [
-37,
-30
-],
-"bizeps": [
-14,
-12
-],
-"trizeps": [
-29,
-29
-],
-"unterarm_b": [
-18,
-18
-],
-"unterarm_s": [
-17,
-19
-],
-"bauch": [
-22,
 24
 ],
-"schraeg": [
+"serratus": [
 27,
-25
+28
 ],
-"strecker": [
-15,
+"bizeps": [
+12,
+11
+],
+"trizeps": [
+18,
 15
 ],
-"gluteus": [
+"unterarm_b": [
 17,
 17
+],
+"unterarm_s": [
+14,
+14
+],
+"bauch": [
+12,
+12
+],
+"schraeg": [
+30,
+21
+],
+"strecker": [
+22,
+16
+],
+"gluteus": [
+16,
+22
 ],
 "glut_med": [
-17,
-17
+20,
+18
 ],
 "hueftbeuger": [
-24,
-25
+31,
+18
 ],
 "quadrizeps": [
-17,
-17
+21,
+19
 ],
 "adduktoren": [
-21,
-17
+13,
+24
 ],
 "hamstrings": [
-17,
-17
+16,
+18
 ],
 "wade": [
-39,
-32
+33,
+31
 ],
 "schienbein": [
 13,
-13
+12
 ]
 }
 },
@@ -588502,95 +588502,95 @@
 4
 ],
 "nacken": [
-27,
-21
-],
-"trapez": [
-35,
-25
-],
-"latissimus": [
-34,
+21,
 17
 ],
+"trapez": [
+25,
+22
+],
+"latissimus": [
+16,
+19
+],
 "delta_v": [
-39,
-25
+24,
+23
 ],
 "delta_s": [
-25,
-16
+16,
+10
 ],
 "delta_h": [
 10,
 10
 ],
 "rotatoren": [
-16,
-15
+20,
+14
 ],
 "brust": [
 13,
-19
-],
-"serratus": [
-37,
-30
-],
-"bizeps": [
-13,
-12
-],
-"trizeps": [
-26,
-28
-],
-"unterarm_b": [
-18,
-18
-],
-"unterarm_s": [
-17,
-19
-],
-"bauch": [
-22,
 23
 ],
-"schraeg": [
-26,
-24
+"serratus": [
+29,
+28
 ],
-"strecker": [
-15,
-15
+"bizeps": [
+12,
+11
 ],
-"gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
+"trizeps": [
+19,
 16
 ],
-"hueftbeuger": [
-23,
-25
+"unterarm_b": [
+17,
+17
 ],
-"quadrizeps": [
+"unterarm_s": [
+14,
+14
+],
+"bauch": [
+12,
+12
+],
+"schraeg": [
+30,
+20
+],
+"strecker": [
+22,
+16
+],
+"gluteus": [
 16,
+22
+],
+"glut_med": [
+20,
 18
 ],
-"adduktoren": [
+"hueftbeuger": [
+31,
+18
+],
+"quadrizeps": [
 21,
-17
+20
+],
+"adduktoren": [
+13,
+24
 ],
 "hamstrings": [
 16,
-17
+18
 ],
 "wade": [
-39,
+33,
 31
 ],
 "schienbein": [
@@ -757473,7 +757473,7 @@
 "art": "nachgebaut",
 "nr": "",
 "cam": [
-150,
+-62,
 8,
 5.0
 ],
@@ -757490,98 +757490,98 @@
 ],
 "nacken": [
 20,
-23
+18
 ],
 "trapez": [
-24,
-27
+25,
+21
 ],
 "latissimus": [
-20,
-17
-],
-"delta_v": [
-31,
-32
-],
-"delta_s": [
-12,
-16
-],
-"delta_h": [
-10,
-10
-],
-"rotatoren": [
-20,
-25
-],
-"brust": [
-15,
+14,
 15
 ],
-"serratus": [
-31,
-32
-],
-"bizeps": [
-21,
-20
-],
-"trizeps": [
-17,
-14
-],
-"unterarm_b": [
-22,
+"delta_v": [
+18,
 24
 ],
-"unterarm_s": [
+"delta_s": [
+15,
+12
+],
+"delta_h": [
+13,
+9
+],
+"rotatoren": [
+21,
+13
+],
+"brust": [
+13,
+18
+],
+"serratus": [
+26,
+28
+],
+"bizeps": [
+13,
+16
+],
+"trizeps": [
+12,
+13
+],
+"unterarm_b": [
 18,
 17
 ],
-"bauch": [
+"unterarm_s": [
 13,
 13
 ],
+"bauch": [
+12,
+12
+],
 "schraeg": [
-22,
-22
+16,
+19
 ],
 "strecker": [
-29,
-25
+20,
+22
 ],
 "gluteus": [
-16,
-20
+14,
+14
 ],
 "glut_med": [
-22,
-18
-],
-"hueftbeuger": [
-23,
-15
-],
-"quadrizeps": [
-18,
-23
-],
-"adduktoren": [
-12,
-18
-],
-"hamstrings": [
-16,
+15,
 17
 ],
+"hueftbeuger": [
+18,
+11
+],
+"quadrizeps": [
+14,
+21
+],
+"adduktoren": [
+13,
+11
+],
+"hamstrings": [
+14,
+14
+],
 "wade": [
-33,
-20
+28,
+26
 ],
 "schienbein": [
-12,
+11,
 11
 ]
 }
@@ -757596,99 +757596,99 @@
 ],
 "nacken": [
 21,
-25
+18
 ],
 "trapez": [
-26,
-29
+25,
+22
 ],
 "latissimus": [
-22,
-19
+15,
+16
 ],
 "delta_v": [
-36,
-36
+24,
+28
 ],
 "delta_s": [
+15,
+12
+],
+"delta_h": [
+13,
+10
+],
+"rotatoren": [
+22,
+16
+],
+"brust": [
 13,
 18
 ],
-"delta_h": [
-11,
-11
-],
-"rotatoren": [
-23,
-29
-],
-"brust": [
-16,
-16
-],
 "serratus": [
-33,
-35
+28,
+30
 ],
 "bizeps": [
-24,
-23
+15,
+17
 ],
 "trizeps": [
-20,
-15
+13,
+13
 ],
 "unterarm_b": [
-24,
-26
+19,
+17
 ],
 "unterarm_s": [
-20,
-19
+13,
+13
 ],
 "bauch": [
-14,
-14
+12,
+12
 ],
 "schraeg": [
-25,
-24
-],
-"strecker": [
-30,
+17,
 26
 ],
+"strecker": [
+23,
+23
+],
 "gluteus": [
+15,
+15
+],
+"glut_med": [
+15,
+18
+],
+"hueftbeuger": [
+19,
+15
+],
+"quadrizeps": [
 17,
 22
 ],
-"glut_med": [
-25,
-19
-],
-"hueftbeuger": [
-23,
-18
-],
-"quadrizeps": [
-21,
-23
-],
 "adduktoren": [
-12,
-21
+14,
+12
 ],
 "hamstrings": [
-18,
-18
+15,
+15
 ],
 "wade": [
-34,
-21
+28,
+28
 ],
 "schienbein": [
-15,
-13
+11,
+11
 ]
 }
 },
@@ -757702,99 +757702,99 @@
 ],
 "nacken": [
 25,
-30
+26
 ],
 "trapez": [
 30,
-33
+32
 ],
 "latissimus": [
-21,
-21
+18,
+18
 ],
 "delta_v": [
-41,
-41
+29,
+32
 ],
 "delta_s": [
-18,
-22
+21,
+24
 ],
 "delta_h": [
-12,
-13
+11,
+14
 ],
 "rotatoren": [
-32,
-33
+26,
+25
 ],
 "brust": [
-17,
+20,
 19
 ],
 "serratus": [
-37,
-38
+33,
+35
 ],
 "bizeps": [
-25,
-27
+17,
+17
 ],
 "trizeps": [
-26,
-19
+24,
+14
 ],
 "unterarm_b": [
-26,
-30
+19,
+18
 ],
 "unterarm_s": [
-21,
-21
+14,
+14
 ],
 "bauch": [
-16,
-15
+14,
+14
 ],
 "schraeg": [
-32,
-28
+31,
+23
 ],
 "strecker": [
-33,
-29
+28,
+26
 ],
 "gluteus": [
-22,
-28
+17,
+21
 ],
 "glut_med": [
-31,
-25
+23,
+22
 ],
 "hueftbeuger": [
-31,
-19
+26,
+15
 ],
 "quadrizeps": [
-24,
+19,
 25
 ],
 "adduktoren": [
-18,
-22
+17,
+17
 ],
 "hamstrings": [
-21,
-22
+17,
+17
 ],
 "wade": [
-37,
-30
+30,
+24
 ],
 "schienbein": [
-17,
-16
+12,
+12
 ]
 }
 },
@@ -757807,100 +757807,100 @@
 4
 ],
 "nacken": [
-22,
+23,
 27
 ],
 "trapez": [
-30,
-33
+28,
+32
 ],
 "latissimus": [
-20,
-17
+17,
+16
 ],
 "delta_v": [
-30,
-26
+27,
+18
 ],
 "delta_s": [
-18,
-25
+20,
+26
 ],
 "delta_h": [
 10,
-12
+15
 ],
 "rotatoren": [
-33,
-32
+21,
+23
 ],
 "brust": [
 13,
-18
+20
 ],
 "serratus": [
-32,
-33
+31,
+30
 ],
 "bizeps": [
-16,
-16
+12,
+11
 ],
 "trizeps": [
-26,
-14
+23,
+15
 ],
 "unterarm_b": [
-18,
-18
+17,
+17
 ],
 "unterarm_s": [
-15,
-16
-],
-"bauch": [
 14,
 14
 ],
+"bauch": [
+13,
+13
+],
 "schraeg": [
-20,
-25
+25,
+18
 ],
 "strecker": [
 30,
-29
+25
 ],
 "gluteus": [
-21,
+18,
 18
 ],
 "glut_med": [
 17,
-25
+23
 ],
 "hueftbeuger": [
-15,
-12
+14,
+15
 ],
 "quadrizeps": [
-22,
-33
+21,
+26
 ],
 "adduktoren": [
-21,
+20,
 12
 ],
 "hamstrings": [
-20,
-18
+19,
+16
 ],
 "wade": [
-17,
-20
+21,
+31
 ],
 "schienbein": [
-16,
-16
+18,
+21
 ]
 }
 },
@@ -757914,99 +757914,99 @@
 ],
 "nacken": [
 23,
-28
+26
 ],
 "trapez": [
-31,
-34
+28,
+31
 ],
 "latissimus": [
-21,
-18
+17,
+16
 ],
 "delta_v": [
-31,
-26
+27,
+19
 ],
 "delta_s": [
-19,
-26
+20,
+24
 ],
 "delta_h": [
-11,
-13
+10,
+14
 ],
 "rotatoren": [
-33,
-33
+21,
+24
 ],
 "brust": [
 13,
 19
 ],
 "serratus": [
-32,
-33
+31,
+29
 ],
 "bizeps": [
-16,
-16
+11,
+12
 ],
 "trizeps": [
-27,
-14
+21,
+13
 ],
 "unterarm_b": [
-18,
-18
-],
-"unterarm_s": [
-15,
+17,
 17
 ],
-"bauch": [
+"unterarm_s": [
 14,
 14
 ],
+"bauch": [
+13,
+13
+],
 "schraeg": [
-21,
-25
-],
-"strecker": [
-31,
-30
-],
-"gluteus": [
 24,
-17
-],
-"glut_med": [
-18,
-27
-],
-"hueftbeuger": [
-17,
-13
-],
-"quadrizeps": [
-20,
-34
-],
-"adduktoren": [
-25,
-13
-],
-"hamstrings": [
-23,
 18
 ],
+"strecker": [
+27,
+24
+],
+"gluteus": [
+20,
+15
+],
+"glut_med": [
+16,
+20
+],
+"hueftbeuger": [
+15,
+14
+],
+"quadrizeps": [
+19,
+28
+],
+"adduktoren": [
+22,
+11
+],
+"hamstrings": [
+20,
+16
+],
 "wade": [
-18,
+16,
 30
 ],
 "schienbein": [
-18,
-20
+13,
+19
 ]
 }
 },
@@ -758019,100 +758019,100 @@
 4
 ],
 "nacken": [
-25,
-28
+26,
+25
 ],
 "trapez": [
-31,
-32
+30,
+30
 ],
 "latissimus": [
-25,
-19
+17,
+17
 ],
 "delta_v": [
-36,
-33
+26,
+26
 ],
 "delta_s": [
-18,
-23
+23,
+22
 ],
 "delta_h": [
-11,
-11
+12,
+13
 ],
 "rotatoren": [
-28,
-31
+22,
+24
 ],
 "brust": [
-16,
+17,
 18
 ],
 "serratus": [
-35,
-35
+32,
+32
 ],
 "bizeps": [
-23,
-21
-],
-"trizeps": [
-25,
-15
-],
-"unterarm_b": [
-24,
-24
-],
-"unterarm_s": [
-19,
+18,
 18
 ],
-"bauch": [
+"trizeps": [
+24,
+14
+],
+"unterarm_b": [
+20,
+18
+],
+"unterarm_s": [
 14,
 14
 ],
+"bauch": [
+14,
+13
+],
 "schraeg": [
-22,
-21
+28,
+23
 ],
 "strecker": [
-31,
-29
+28,
+25
 ],
 "gluteus": [
-22,
-17
+21,
+16
 ],
 "glut_med": [
-18,
-26
+17,
+22
 ],
 "hueftbeuger": [
-16,
-13
+17,
+14
 ],
 "quadrizeps": [
-22,
-30
+20,
+27
 ],
 "adduktoren": [
-24,
-13
+22,
+12
 ],
 "hamstrings": [
-22,
-18
+20,
+17
 ],
 "wade": [
-17,
-32
+21,
+35
 ],
 "schienbein": [
-15,
-19
+13,
+18
 ]
 }
 }
