@@ -15,6 +15,8 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 
 **[See all 1,928 motions](gallery/README.md)**, moving, sorted by sport. No installation needed.
 
+![All sports at a glance](media/all-sports.jpg)
+
 <table>
 <tr>
 <td width="33%" align="center"><a href="gallery/football-soccer.md"><img src="gallery/img/fallrueck.webp" width="280" alt="Football"></a><br><a href="gallery/football-soccer.md">Football</a></td>
@@ -80,7 +82,7 @@ More in [How accurate is it?](#how-accurate-is-it) and [DISCLAIMER.md](DISCLAIME
 
 ![First page of the app from top to bottom](media/tour.gif)
 
-**The sports of version 1.0**
+**All sports**
 
 ![The names of all sports](media/sports-wheel.gif)
 
