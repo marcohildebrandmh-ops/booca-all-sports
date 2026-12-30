@@ -144,6 +144,8 @@ Then open the folder with Claude Code; it finds the tools and the skill by itsel
 python3 tools/check.py all kniebeuge
 ```
 
+Why both numbers and eyes: some forearms were twisted by 280 degrees and every number was green, until a person looked. Now there is a check for it. The math says where to look, it does not say that a motion is good.
+
 It measures bent wrists, wrung forearms, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
 
 ### Use the football clips in your game
