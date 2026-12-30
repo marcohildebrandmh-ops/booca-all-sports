@@ -159,9 +159,46 @@ Nothing is locked. The app is plain HTML, CSS and JavaScript without a build ste
 | Buttons, texts, pages | `app/index.html`, `app/js/app.js`, `app/js/start.js` |
 | How muscles light up | `app/js/figur.js` |
 | The skin of the figure (easy) | the pictures `app/a/muskel/muskel_c.webp` and `muskel_n.webp`, for the woman `app/a/frau/frau_c.webp` and `frau_n.webp` |
-| The whole figure (harder) | `app/a/muskel/muskel.glb`. Your model needs the same bones with the same names and the same resting pose, and its own muscle map `app/a/karte.bin` (4 bytes for every point of the body), or the wrong muscles light up |
+| The whole figure, your own 3D model (harder) | see [Put your own 3D model in](#put-your-own-3d-model-in) |
 
 Easiest with an AI that writes code: open the folder and say what you want, for example "make the background dark and the buttons bigger". Please keep the credit to Booca, but use your own name and logo.
+
+### Put your own 3D model in
+
+You can swap the whole figure for your own character. **At your own risk:** our motions and checks were made for our figure, so look at the result yourself. It does not touch this repo, only your copy.
+
+1. **Copy the project** (press **Fork**, then download it).
+2. **Open our figure** `app/a/muskel/muskel.glb` in Blender or another 3D program. Keep its 66 bones, their names and the pose. Put your character onto them, about the same size (hands, feet and joints in the same places), and copy the bone weights from our body to yours.
+3. **Export it as `.glb`**: one mesh, one material, with normals, a UV map and bone weights, without animations. Metres, y up.
+4. **Put it in:**
+
+```bash
+python3 -m pip install numpy scipy
+```
+
+```bash
+python3 tools/own_figure.py my_figure.glb
+```
+
+The tool checks the bones, sorts them and copies the muscle map from our body to yours, so the right muscles light up. For the woman add `woman` at the end.
+
+5. **Your colours** go into `app/a/muskel/muskel_c.webp`, your normal map into `muskel_n.webp`. Reload the page.
+
+Back to our figure at any time:
+
+```bash
+python3 tools/own_figure.py original
+```
+
+Good to know:
+
+- Other body sizes work, but then hands can miss the bar and feet the floor.
+- The views "Skin" and "Skeleton" still show our body, they are separate files. Clothes and helmets are cut for our body too.
+- The muscle values stay those of our figure. They say nothing about your character.
+- We tested it with changed versions of our own body, not with every 3D program.
+- Only use models you have the rights to, and please no real people without their consent.
+
+Want the motions in a game engine instead? The football clips in `export/` are made for that, see below.
 
 ### Use the football clips in your game
 
