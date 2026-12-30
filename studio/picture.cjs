@@ -4,7 +4,7 @@ let chromium; try { ({ chromium } = require('playwright')); } catch { console.er
 const [, , out, root, key, width, shots] = process.argv, L = JSON.parse(shots), W = +width, H = Math.round(W * .72);
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp' };
 (async () => {
-  const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(0, '127.0.0.1');
+  const srv = http.createServer((q, r) => { const f = path.join(root, path.normalize('/' + decodeURIComponent(q.url.split('?')[0]))); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(0, '127.0.0.1');
   // the browser of Playwright, else a Chrome, Edge or Chromium that is there anyway
   const args = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], tries = [process.env.BOOCA_CHROME && { executablePath: process.env.BOOCA_CHROME }, {}, { channel: 'chrome' }, { channel: 'msedge' }, { executablePath: '/opt/pw-browsers/chromium' }, { executablePath: '/usr/bin/chromium' }].filter(Boolean); let b, err;
   for (const o of tries) if (!b) b = await chromium.launch({ ...o, args: process.getuid?.() === 0 ? [...args, '--no-sandbox'] : args }).catch(e => { err ??= e; });
