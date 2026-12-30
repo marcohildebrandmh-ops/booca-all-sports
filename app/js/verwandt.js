@@ -58,8 +58,9 @@ const G = [
 import { VERWANDT_NEU } from './verwandt_runden.js';
 export const VERWANDT = new Map([...G, ...VERWANDT_NEU].flatMap(([k, n]) => n.split(', ').map(x => [x, k])));
 import { AEHNLICH } from './aehnlich.js';
+import { ZIEL } from './zuordnung.js';
 const WORT = new Map();
 /** 'gleiche' or 'ähnliche' */
 export const wort = n => WORT.get(n) || 'gleiche';
 /** once, with the data: takes in the similar ones, drops keys and names that do not fit the data */
-export function fuelle(daten) { const K = new Set(daten.map(x => x.key)), S = new Set(daten.map(x => x.sport)); for (const [k, l] of AEHNLICH) for (const n of l.split(', ')) if (!VERWANDT.has(n)) { VERWANDT.set(n, k); WORT.set(n, 'ähnliche'); } for (const [n, k] of [...VERWANDT]) { const g = k.filter(x => K.has(x)); if (!g.length || S.has(n)) VERWANDT.delete(n); else VERWANDT.set(n, g); } }
+export function fuelle(daten) { const K = new Set(daten.map(x => x.key)), S = new Set(daten.map(x => x.sport)); for (const [k, l] of AEHNLICH) for (const n of l.split(', ')) if (!VERWANDT.has(n)) { VERWANDT.set(n, k); WORT.set(n, 'ähnliche'); } for (const [k, l] of ZIEL) if (K.has(k[0])) for (const n of l.split(', ')) if (VERWANDT.has(n)) VERWANDT.set(n, k); for (const [n, k] of [...VERWANDT]) { const g = k.filter(x => K.has(x)); if (!g.length || S.has(n)) VERWANDT.delete(n); else VERWANDT.set(n, g); } }

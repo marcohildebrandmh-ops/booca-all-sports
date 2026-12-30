@@ -149,6 +149,20 @@ Why both numbers and eyes: some forearms were twisted by 280 degrees and every n
 
 It measures bent wrists, wrung forearms, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
 
+### Change the look or the figure
+
+Nothing is locked. The app is plain HTML, CSS and JavaScript without a build step: copy it (press **Fork**), change a file, reload the page. Your copy is yours, this repo stays as it is.
+
+| You want to change | Where |
+|---|---|
+| Colours, fonts, layout | `app/stil.css`, `app/schrift.css` |
+| Buttons, texts, pages | `app/index.html`, `app/js/app.js`, `app/js/start.js` |
+| How muscles light up | `app/js/figur.js` |
+| The skin of the figure (easy) | the pictures `app/a/muskel/muskel_c.webp` and `muskel_n.webp`, for the woman `app/a/frau/frau_c.webp` and `frau_n.webp` |
+| The whole figure (harder) | `app/a/muskel/muskel.glb`. Your model needs the same bones with the same names and the same resting pose, and its own muscle map `app/a/karte.bin` (4 bytes for every point of the body), or the wrong muscles light up |
+
+Easiest with an AI that writes code: open the folder and say what you want, for example "make the background dark and the buttons bigger". Please keep the credit to Booca, but use your own name and logo.
+
 ### Use the football clips in your game
 
 1. Take `export/fussball.glb` and `export/fussball.clips.json`.
