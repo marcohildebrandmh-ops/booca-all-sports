@@ -41,7 +41,7 @@ def faults(r):
             o.append((2 + (deg - limit) / 15 + share / 40, f'{side} wrist bent {deg} degrees {kind} at {sec:.2f} s, over the limit for {share} % of the time'))
     for t in r['twist']:
         if t[1] == 'wrung':
-            o.append((6, f'{t[2]} wrung the wrong way round, {t[3]} degrees at {t[4]:.2f} s'))
+            o.append((20, f'{t[2]} wrung the wrong way round, {t[3]} degrees at {t[4]:.2f} s'))
         elif t[3] >= t[5] + 4:
             o.append((1 + (t[3] - t[5]) / 6, f'{t[2]} of the {t[1]}: {t[3]} % of the skin out of shape at {t[4]:.2f} s (usual up to {t[5]} %)'))
     for z in r['overlap']:
@@ -63,7 +63,7 @@ def main():
 
 Plain math looked at all {len(R):,} motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **{len(L)} motions in {len(sports)} sports have at least one place worth a look.** {len(R) - len(L):,} have none.
 
-**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back. That is where somebody has to know the sport, and that is where you come in.
+**A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, those come first.
 
 ## Take one
 

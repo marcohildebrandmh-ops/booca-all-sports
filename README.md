@@ -40,6 +40,7 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 - **This is animation, not medicine.** No diagnosis, no rehab, no training advice.
 - **It is about how a movement runs, not about a perfect body.** Most motions are built by hand. Joint angles are compared with studies for 65 motions only, all others are not compared.
 - **Most muscle values are calculated, not measured.** Every motion shows its label.
+- **Want to help?** [FLAGGED.md](FLAGGED.md) lists the motions where plain math found something to look at. Pick one from a sport you know.
 - **Make it better.** Refine any motion with your own AI (AllSports MCP below), or put your own character on the football skeleton in `export/`.
 
 More in [How accurate is it?](#how-accurate-is-it) and [DISCLAIMER.md](DISCLAIMER.md).
