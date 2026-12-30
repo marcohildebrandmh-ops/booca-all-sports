@@ -47,7 +47,7 @@ def voll(rig,D,finger):
     n=len(D['Hips']); D=dict(D)
     for s,sg in(('Left',1),('Right',-1)):
         A,F,H,S=D[s+'Arm'],D[s+'ForeArm'],D[s+'Hand'],D[s+'Shoulder']; fd=norm(rig.off(s+'ForeArm',s+'Hand')); ad=norm(rig.off(s+'Arm',s+'ForeArm'))
-        tw=runde_(twist(F.inv()*H,fd)); D[s+'ForeTw1']=F*Ro.from_rotvec(tw[:,None]*.45*fd); D[s+'ForeTw2']=F*Ro.from_rotvec(tw[:,None]*.92*fd)
+        tw=runde_(twist(F.inv()*H,fd)); D[s+'ForeTw1']=F*Ro.from_rotvec(tw[:,None]*.35*fd); D[s+'ForeTw2']=F*Ro.from_rotvec(tw[:,None]*.75*fd)   # spread evenly from elbow to wrist (.45 and .92 until 30.12.2026 looked wrung behind the elbow; clips written before keep that)
         # shoulder end of the upper arm turns less than its elbow end
         sw=between(ad,(S.inv()*A).apply(ad)); at=twist(sw.inv()*(S.inv()*A),ad); D[s+'ArmTw']=A; o=oberarm_(at); D[s+'Arm']=S*sw*Ro.from_rotvec((at-(weich_(o) if n>8 and np.abs(np.diff(o)).max()>.12 else o))[:,None]*ad)
         D[s+'ShouH']=half(S,D[s+'Arm'],.65); D[s+'ElbH']=half(A,F); D[s+'HipH']=half(D['Hips'],D[s+'UpLeg']); D[s+'KneeH']=half(D[s+'UpLeg'],D[s+'Leg'])

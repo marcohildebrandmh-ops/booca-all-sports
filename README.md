@@ -1,6 +1,6 @@
 # Booca All Sports
 
-**A free 3D compendium of human movement.** One muscle figure, as a man or a woman, 151 sports, 1,351 motions. The working muscles light up and are labelled. Runs in the browser, no build step, made with tablets in mind.
+**A free 3D compendium of human movement.** One muscle figure, as a man or a woman, 414 sports, 1,928 motions. The working muscles light up and are labelled. Runs in the browser, no build step, made with tablets in mind.
 
 ![Motions from the app](media/moves.gif)
 
@@ -13,7 +13,7 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 
 ## Gallery
 
-**[See all 1,351 motions](gallery/README.md)**, moving, sorted by sport. No installation needed.
+**[See 1,351 of the motions](gallery/README.md)**, moving, sorted by sport. No installation needed. These are the motions of version 1.0, the pictures of the new ones follow. In the app all of them are there already.
 
 <table>
 <tr>
@@ -33,14 +33,26 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 </tr>
 </table>
 
+## Please read this first
+
+- **This is animation, not medicine.** No diagnosis, no rehab, no training advice.
+- **It is about how a movement runs, not about a perfect body.** Most motions are built by hand. Joint angles are compared with studies for 65 motions only, all others are not compared.
+- **Most muscle values are calculated, not measured.** Every motion shows its label.
+- **Make it better.** Refine any motion with your own AI (AllSports MCP below), or put your own character on the football skeleton in `export/`.
+
+More in [How accurate is it?](#how-accurate-is-it) and [DISCLAIMER.md](DISCLAIMER.md).
+
 ## What is in it
 
-- **1,351 motions in 151 sports**: from football duels and strength exercises to canoe, judo and wheelchair sports
+- **1,928 motions in 414 sports**: from football duels and strength exercises to canoe, judo and wheelchair sports
 - **Muscle activity** for 25 muscle groups on each side of the body, for every phase of a motion
+- **1,264 more sports and variants** open the closest motion we have. The app marks them as the same or as a similar motion, and they are not counted as motions of their own
+- **English and German**: one tap switches the whole app
+- **Sort and filter**: from A to Z, by kind of sport, Olympic sports
 - **Skin, muscles, skeleton**: switchable
 - **Joint angles**: arcs and degrees at knee, hip, elbow, shoulder and foot, live with the motion
-- **A traffic light on every motion**, so you always see how solid the muscle values are: 90 Verified, 487 Partly backed, 774 Calculated
-- **Sources**: more than 1,090 scientific papers and data sets and more than 800 coaching and federation pages, all listed in [SOURCES.md](SOURCES.md)
+- **A traffic light on every motion**, so you always see how solid the muscle values are: 90 Verified, 487 Partly backed, 1,351 Calculated
+- **Sources**: more than 1,457 scientific papers and data sets and more than 800 coaching and federation pages, all listed in [SOURCES.md](SOURCES.md)
 - **Professionals compared**: what the best do differently, measured. Their names are left out on purpose
 - **Camera comparison**: film yourself and compare your movement with the figure. The video stays on your device
 - **AllSports MCP**: refine any motion with your own AI, on your own computer, without a key from us
@@ -68,7 +80,7 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 
 ![First page of the app from top to bottom](media/tour.gif)
 
-**All 151 sports**
+**The sports of version 1.0**
 
 ![The names of all sports](media/sports-wheel.gif)
 
@@ -92,7 +104,7 @@ We say it openly, because it matters more than a nice picture:
 | **Partly backed** | Studies measured only some muscles, only a mean, a part of this motion or a closely related one. The rest is estimated or calculated |
 | **Calculated** | No fitting study yet. The values come from a body model and anatomy |
 
-Most motions are not Verified yet, and the app says so. The app is in German: Verified, *Teilweise belegt*, *Berechnet*. Calculated values come from a musculoskeletal model that is calibrated against published measurements. About 170 motions use real recordings, the others are rebuilt by hand: from published joint angles where we found them, otherwise from technique descriptions and anatomy. The traffic light speaks about muscles only. Joint angles are compared separately: for 65 motions the app shows single angles next to 86 published sources (button "Winkel"). 260 of 321 angles lie in the range measured in people, deviations are shown openly. 19 of these motions were adjusted to those studies, so this is a comparison, not an independent proof. The other motions are not compared; for many no study exists. Large parts of the research, modelling and checking were done with AI assistants under human direction. See [DISCLAIMER.md](DISCLAIMER.md).
+Most motions are not Verified yet, and the app says so. In the German view the labels read Verified, *Teilweise belegt* and *Berechnet*. Calculated values come from a musculoskeletal model that is calibrated against published measurements. About 170 motions use real recordings, the others are rebuilt by hand: from published joint angles where we found them, otherwise from technique descriptions and anatomy. The traffic light speaks about muscles only. Joint angles are compared separately: for 65 motions the app shows single angles next to 86 published sources (button "Winkel"). 260 of 321 angles lie in the range measured in people, deviations are shown openly. 19 of these motions were adjusted to those studies, so this is a comparison, not an independent proof. The other motions are not compared; for many no study exists. Large parts of the research, modelling and checking were done with AI assistants under human direction. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Get started
 
