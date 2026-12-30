@@ -58,6 +58,7 @@ import fit from './geraete_fit.js';
 import neusport from './geraete_neusport.js';
 import wasser from './geraete_wasser.js';
 import haut from './geraete_haut.js';
+import tausch from './geraete_tausch.js';
 const leinwand = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; return t; };
 const stoff = (o) => new T.MeshStandardMaterial({ roughness: .6, ...o });
 const kugel = (r, map, o = {}) => { const m = new T.Mesh(new T.SphereGeometry(r, 48, 32), stoff({ map, ...o })); return m; };
@@ -98,5 +99,5 @@ const BAU = {
   golfschlaeger: k => { const g = new T.Group(), L = k.laenge, st = stoff({ color: '#c9ced3', roughness: .22, metalness: .75 }), gr = stoff({ color: '#17191c', roughness: .85 }), z = (r0, r1, h, y, m) => { const q = new T.Mesh(new T.CylinderGeometry(r0, r1, h, 14), m); q.position.y = y; g.add(q); }; z(.013, .0105, .27, .0, gr); z(.007, .0048, L - .12, -(L + .12) / 2, st);
     const f = new T.Shape(); f.moveTo(-.004, .012); f.quadraticCurveTo(-.012, -.02, .004, -.026); f.lineTo(.07, -.022); f.quadraticCurveTo(.09, -.01, .082, .022); f.quadraticCurveTo(.03, .004, -.004, .012); const h = new T.Mesh(new T.ExtrudeGeometry(f, { depth: .012, bevelEnabled: true, bevelSize: .003, bevelThickness: .003, bevelSegments: 2 }), st); h.rotation.y = -Math.PI / 2; h.rotation.order = 'YXZ'; h.position.set(.006, -L, 0); g.add(h); return g; },
 };
-const MEHR = [haut, handschuhe, stiefel, ...RUNDEN, n2wrestling, n2show, n2outdoor, n2dodge, fuss4, fuss2, neu24, neu22, neu21, neu20, neu19, neu18, neu17, neu16, neu15, neu14, neu13, neu12, neu11, neu10, neu9, neu8, neu7, neu6, neu5, neu4, neu3, fuell8, fuell7, fuell6, fuell5, fuell4, fuell3, fuell2, fuell1, komp3, ball, schlaeger, kampf, wasser, neusport, fit, fit2, fit3, komp2, komp1, luecken, komp4, reiten, indoor, besser, dehnen, neu2, neu1];
+const MEHR = [haut, tausch, handschuhe, stiefel, ...RUNDEN, n2wrestling, n2show, n2outdoor, n2dodge, fuss4, fuss2, neu24, neu22, neu21, neu20, neu19, neu18, neu17, neu16, neu15, neu14, neu13, neu12, neu11, neu10, neu9, neu8, neu7, neu6, neu5, neu4, neu3, fuell8, fuell7, fuell6, fuell5, fuell4, fuell3, fuell2, fuell1, komp3, ball, schlaeger, kampf, wasser, neusport, fit, fit2, fit3, komp2, komp1, luecken, komp4, reiten, indoor, besser, dehnen, neu2, neu1];
 export function geraet(d) { if (d.art === 'sprungbrett' && d.h === undefined) d = { ...d, art: 'turnbrett' }; /* the vault's board, not the diving board */ const o = BAU[d.art] ? BAU[d.art](d) : MEHR.map(m => m(T, stoff, d)).find(m => m[d.art])[d.art](d); o.traverse(q => { if (q.isMesh && !q.userData.ohne) q.castShadow = q.receiveShadow = true; }); return o; }
