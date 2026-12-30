@@ -137836,7 +137836,7 @@
 "notiz": ""
 },
 {
-"key": "ju_dre",
+"key": "ju_siu",
 "sport": "Fußball",
 "gruppe": "Jubel",
 "stil": "einen portugiesischen Weltfußballer",
@@ -756456,218 +756456,6 @@
 "berechnet": true,
 "spiel": "",
 "phasen": {
-"bereit": {
-"name": "Bereit",
-"text": "Das Gewehr liegt in beiden Händen.",
-"werte": {
-"hals": [
-4,
-4
-],
-"nacken": [
-21,
-24
-],
-"trapez": [
-26,
-28
-],
-"latissimus": [
-26,
-17
-],
-"delta_v": [
-35,
-31
-],
-"delta_s": [
-14,
-17
-],
-"delta_h": [
-10,
-11
-],
-"rotatoren": [
-15,
-29
-],
-"brust": [
-17,
-15
-],
-"serratus": [
-33,
-32
-],
-"bizeps": [
-21,
-22
-],
-"trizeps": [
-14,
-14
-],
-"unterarm_b": [
-22,
-24
-],
-"unterarm_s": [
-19,
-17
-],
-"bauch": [
-13,
-13
-],
-"schraeg": [
-26,
-19
-],
-"strecker": [
-28,
-23
-],
-"gluteus": [
-16,
-15
-],
-"glut_med": [
-17,
-16
-],
-"hueftbeuger": [
-17,
-14
-],
-"quadrizeps": [
-17,
-19
-],
-"adduktoren": [
-11,
-17
-],
-"hamstrings": [
-15,
-16
-],
-"wade": [
-27,
-23
-],
-"schienbein": [
-12,
-11
-]
-}
-},
-"anheben": {
-"name": "Anheben",
-"text": "Schaft an Schulter und Wange.",
-"werte": {
-"hals": [
-4,
-4
-],
-"nacken": [
-32,
-28
-],
-"trapez": [
-38,
-33
-],
-"latissimus": [
-31,
-26
-],
-"delta_v": [
-41,
-33
-],
-"delta_s": [
-29,
-19
-],
-"delta_h": [
-12,
-17
-],
-"rotatoren": [
-22,
-33
-],
-"brust": [
-19,
-25
-],
-"serratus": [
-40,
-35
-],
-"bizeps": [
-24,
-28
-],
-"trizeps": [
-31,
-30
-],
-"unterarm_b": [
-25,
-31
-],
-"unterarm_s": [
-21,
-20
-],
-"bauch": [
-15,
-15
-],
-"schraeg": [
-30,
-23
-],
-"strecker": [
-30,
-26
-],
-"gluteus": [
-19,
-19
-],
-"glut_med": [
-22,
-18
-],
-"hueftbeuger": [
-19,
-27
-],
-"quadrizeps": [
-25,
-20
-],
-"adduktoren": [
-22,
-18
-],
-"hamstrings": [
-19,
-19
-],
-"wade": [
-41,
-33
-],
-"schienbein": [
-15,
-14
-]
-}
-},
 "einrichten": {
 "name": "Einrichten",
 "text": "Rumpf zurücklehnen, ausatmen.",
@@ -756677,100 +756465,100 @@
 4
 ],
 "nacken": [
-31,
-22
+29,
+19
 ],
 "trapez": [
-35,
-28
+36,
+24
 ],
 "latissimus": [
-24,
+29,
 24
 ],
 "delta_v": [
-33,
-29
+36,
+30
 ],
 "delta_s": [
-30,
-18
+25,
+11
 ],
 "delta_h": [
 10,
-11
+12
 ],
 "rotatoren": [
-18,
+27,
 16
 ],
 "brust": [
 13,
-27
+31
 ],
 "serratus": [
 36,
-33
+32
 ],
 "bizeps": [
-17,
+18,
 12
 ],
 "trizeps": [
-30,
-27
+28,
+14
 ],
 "unterarm_b": [
-19,
-18
+22,
+21
 ],
 "unterarm_s": [
-18,
-18
+15,
+15
 ],
 "bauch": [
-13,
+14,
 13
 ],
 "schraeg": [
-28,
-18
+35,
+21
 ],
 "strecker": [
-21,
-16
+26,
+18
 ],
 "gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
-17
-],
-"hueftbeuger": [
 18,
 25
 ],
+"glut_med": [
+23,
+20
+],
+"hueftbeuger": [
+34,
+20
+],
 "quadrizeps": [
-25,
-18
+23,
+22
 ],
 "adduktoren": [
-21,
-16
+14,
+27
 ],
 "hamstrings": [
-17,
-17
+19,
+20
 ],
 "wade": [
 35,
-31
+30
 ],
 "schienbein": [
-13,
-12
+16,
+13
 ]
 }
 },
@@ -756783,100 +756571,100 @@
 4
 ],
 "nacken": [
-31,
-22
+29,
+18
 ],
 "trapez": [
-35,
-28
+36,
+24
 ],
 "latissimus": [
-24,
+29,
 24
 ],
 "delta_v": [
-33,
-29
+36,
+30
 ],
 "delta_s": [
-30,
-17
+26,
+11
 ],
 "delta_h": [
 10,
-11
+12
 ],
 "rotatoren": [
-19,
+27,
 16
 ],
 "brust": [
 13,
-27
+31
 ],
 "serratus": [
 36,
-33
+32
 ],
 "bizeps": [
-17,
+18,
 12
 ],
 "trizeps": [
-30,
-26
+28,
+14
 ],
 "unterarm_b": [
-19,
-18
+22,
+20
 ],
 "unterarm_s": [
-18,
-18
+15,
+15
 ],
 "bauch": [
-13,
+14,
 13
 ],
 "schraeg": [
-28,
-18
+35,
+22
 ],
 "strecker": [
-21,
-16
+26,
+18
 ],
 "gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
-17
-],
-"hueftbeuger": [
 18,
 25
 ],
+"glut_med": [
+23,
+20
+],
+"hueftbeuger": [
+34,
+20
+],
 "quadrizeps": [
-25,
-18
+23,
+22
 ],
 "adduktoren": [
-21,
-16
+14,
+27
 ],
 "hamstrings": [
-17,
-17
+19,
+21
 ],
 "wade": [
 35,
-31
+30
 ],
 "schienbein": [
-13,
-12
+16,
+13
 ]
 }
 },
@@ -756889,206 +756677,100 @@
 4
 ],
 "nacken": [
-31,
-22
+29,
+19
 ],
 "trapez": [
-35,
-28
+36,
+24
 ],
 "latissimus": [
-24,
+29,
 24
 ],
 "delta_v": [
-33,
-29
+36,
+30
 ],
 "delta_s": [
-30,
-17
+25,
+11
 ],
 "delta_h": [
 10,
-11
+12
 ],
 "rotatoren": [
-18,
+27,
 16
 ],
 "brust": [
 13,
-27
+31
 ],
 "serratus": [
 36,
-33
-],
-"bizeps": [
-17,
-12
-],
-"trizeps": [
-30,
-26
-],
-"unterarm_b": [
-19,
-18
-],
-"unterarm_s": [
-18,
-18
-],
-"bauch": [
-13,
-13
-],
-"schraeg": [
-28,
-18
-],
-"strecker": [
-21,
-16
-],
-"gluteus": [
-17,
-17
-],
-"glut_med": [
-17,
-17
-],
-"hueftbeuger": [
-19,
-25
-],
-"quadrizeps": [
-26,
-18
-],
-"adduktoren": [
-21,
-16
-],
-"hamstrings": [
-17,
-17
-],
-"wade": [
-35,
-31
-],
-"schienbein": [
-13,
-12
-]
-}
-},
-"absetzen": {
-"name": "Absetzen",
-"text": "Das Gewehr wieder senken.",
-"werte": {
-"hals": [
-4,
-4
-],
-"nacken": [
-31,
-27
-],
-"trapez": [
-36,
-31
-],
-"latissimus": [
-32,
-23
-],
-"delta_v": [
-38,
-33
-],
-"delta_s": [
-27,
-18
-],
-"delta_h": [
-11,
-13
-],
-"rotatoren": [
-18,
 32
 ],
-"brust": [
-19,
-25
-],
-"serratus": [
-38,
-34
-],
 "bizeps": [
-23,
-24
+18,
+12
 ],
 "trizeps": [
-29,
-22
-],
-"unterarm_b": [
-24,
-29
-],
-"unterarm_s": [
-20,
-18
-],
-"bauch": [
-15,
+28,
 14
 ],
+"unterarm_b": [
+22,
+21
+],
+"unterarm_s": [
+15,
+15
+],
+"bauch": [
+14,
+13
+],
 "schraeg": [
-31,
+35,
 21
 ],
 "strecker": [
-30,
-25
+26,
+18
 ],
 "gluteus": [
 18,
-19
+25
 ],
 "glut_med": [
-21,
+23,
 20
 ],
 "hueftbeuger": [
-21,
-27
-],
-"quadrizeps": [
-25,
+34,
 20
 ],
+"quadrizeps": [
+23,
+22
+],
 "adduktoren": [
-21,
-19
+14,
+27
 ],
 "hamstrings": [
-18,
-18
+19,
+20
 ],
 "wade": [
-34,
-33
+35,
+30
 ],
 "schienbein": [
-14,
-14
+16,
+13
 ]
 }
 }
@@ -757099,6 +756781,14 @@
 {
 "titel": "ISSF 10 meter air rifle",
 "url": "https://en.wikipedia.org/wiki/ISSF_10_meter_air_rifle",
+"autoren": "",
+"jahr": "",
+"journal": "",
+"belegt": "Ablauf der Bewegung"
+},
+{
+"titel": "Striving for Great Standing Scores, Civilian Marksmanship Program",
+"url": "https://thecmp.org/wp-content/uploads/2020/03/StrivingforGreatStandingScores.pdf",
 "autoren": "",
 "jahr": "",
 "journal": "",

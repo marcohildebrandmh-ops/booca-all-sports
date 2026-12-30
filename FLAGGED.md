@@ -1,6 +1,6 @@
 # Flagged motions
 
-Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **838 motions in 223 sports have at least one place worth a look.** 1,090 have none.
+Plain math looked at all 1,928 motions: sliding feet, joints that snap, bent wrists, wrung forearms, squeezed skin, bodies inside each other. **837 motions in 223 sports have at least one place worth a look.** 1,091 have none.
 
 **A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. Only a wrung forearm is always a fault, and there is none left.
 
@@ -1194,7 +1194,6 @@ The list was made by `tools/check/scan.py` and `tools/check/list.py`. Equipment 
 
 ### Shooting
 
-- [ ] **Standing Rifle** (`sz_gewehr`): right wrist bent 42 degrees sideways at 2.22 s, over the limit for 70 % of the time; forearm in trunk or leg left 10.1 cm at 1.30 s
 - [ ] **Skeet** (`sz_skeet`): left wrist bent 51 degrees sideways at 2.73 s, over the limit for 100 % of the time
 
 ### Short Track

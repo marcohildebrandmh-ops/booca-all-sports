@@ -1968,6 +1968,7 @@ Every source used in the app: 1457 scientific papers, theses and data sets, and 
 - IQA Rulebook 2024 (Regelbuch des Weltverbandes) (2024). https://www.iqasport.org/wp-content/uploads/2024/08/IQARulebook2024.pdf [Quadball]
 - Iron cross (gymnastics). https://en.wikipedia.org/wiki/Iron_cross_(gymnastics) [Turnen]
 - ISSF 10 meter air rifle. https://en.wikipedia.org/wiki/ISSF_10_meter_air_rifle [Sportschießen]
+- Striving for Great Standing Scores, Civilian Marksmanship Program. https://thecmp.org/wp-content/uploads/2020/03/StrivingforGreatStandingScores.pdf [Sportschießen]
 - ISSF National Coach Course: Rifle Shooting. https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/ISSF%20National%20Coach%20Course-%20Rifle%20Shooting.pdf [Biathlon]
 - IUF-Regeln für Einradbasketball (Entwurf 2025). https://lmb.monocycle.info/wp-content/uploads/2025/11/IUF-rules_basketball_en.pdf [Einradbasketball]
 - James Madison University: Secondary jump rope cues. https://www.cisat.jmu.edu/kin/ejc/pdfs/Secondary%20jump%20rope%20cues.pdf [Fitness]
