@@ -1,5 +1,5 @@
 """Runs the checks over many motions and keeps what they say.   python3 tools/check/scan.py out.jsonl part parts [overlap] [KEY ...]
-One line for each motion: {"key", "motion": [...], "wrists": [...], "twist": [...], "overlap": [...]}. Can be stopped and started again, finished motions are skipped.
+One line for each motion: {"key", "motion": [...], "wrists": [...], "twist": [...], "joints": [...], "overlap": [...]}. Can be stopped and started again, finished motions are skipped.
 tools/check/list.py makes FLAGGED.md from it."""
 import contextlib
 import importlib.util
@@ -32,7 +32,7 @@ def main():
     from loesen import Clip
     from greifer import armdrehung
     import numpy as np
-    wrists, twist, overlap = load('wrists'), load('twist'), load('overlap') if with_overlap else None
+    wrists, twist, joints, overlap = load('wrists'), load('twist'), load('joints'), load('overlap') if with_overlap else None
     normal = json.load(open(os.path.join(HERE, 'twist_normal.json')))
     data = json.load(open(os.path.join(ROOT, 'app/a/daten.json'), encoding='utf-8'))
     f = f'{out}.{part}'
@@ -43,11 +43,12 @@ def main():
             if x['key'] in done:
                 continue
             clips = [r['clip'] for r in x['rollen']] if x.get('rollen') else [x['key']]
-            r = dict(key=x['key'], motion=[], wrists=[], twist=[], overlap=[])
+            r = dict(key=x['key'], motion=[], wrists=[], twist=[], joints=[], overlap=[])
             try:
                 C = [Clip(c) for c in clips]
                 r['motion'] = [[q['player'], q['kind'], q['second'], q['size'], q['text']] for q in checks.run(dict(zip(clips, C)))]
                 for n, c in enumerate(C):
+                    r['joints'] += [[n, *q] for q in joints.check(c)]
                     for s in ('Left', 'Right'):
                         for w, kind, limit in zip(wrists.winkel(c, s), ('up/down', 'sideways'), (70, 30)):
                             i = int(w.argmax())

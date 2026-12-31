@@ -6,7 +6,7 @@
 
 **Fine-tune it yourself.** Nothing here is final. With the MCP tools in `studio/` you can change motions and muscle values with your own AI and check the result. You are responsible for your changes.
 
-**Not an anatomical atlas, not a scan.** Muscles, skin and skeleton are a simplified, artistic 3D model. It is no scan of a real human being and shows no real person. Shape, place and size of muscles can differ from real anatomy.
+**Not an anatomical atlas, not a scan.** Muscles, skin and skeleton are a simplified, artistic 3D model. It is no scan of a real human being and shows no real person. Shape, place and size of muscles can differ from real anatomy. The [body check](docs/BODY_CHECK.md) compares joints and bones with published measurements. It is a check for animation, not a medical review, and mistakes remain.
 
 **Every body is different.** Age, build, training, technique and health change how muscles work. Nothing here describes you or a particular person.
 

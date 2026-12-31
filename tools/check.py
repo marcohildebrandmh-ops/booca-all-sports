@@ -3,6 +3,7 @@
   python3 tools/check.py wrists   KEY ...    hands bent too far up, down or sideways            (a second per motion)
   python3 tools/check.py twist    KEY ...    wrung forearms, squeezed or torn skin, man and woman  (about 5 seconds)
   python3 tools/check.py overlap  KEY ...    limbs or equipment inside the body or the partner  (15 to 60 seconds, needs Node.js and Playwright)
+  python3 tools/check.py joints   KEY ...    elbow, knee, hip, ankle, toes, trunk and neck beyond what people can do  (a second per motion)
   python3 tools/check.py sides    KEY ...    do left and right really do the same thing half a loop apart?
   python3 tools/check.py all      KEY ...    everything, one motion after the other
   python3 tools/check.py closeup  out.png man|woman "KEY|time|azimuth|elevation|distance|Bone" ...    close pictures, for example "kniebeuge|1.2|-40|6|1.4|LeftHand"
@@ -14,7 +15,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCRIPTS = {'wrists': 'check/wrists.py', 'twist': 'check/twist.py', 'overlap': 'check/overlap.py', 'sides': 'sides.py'}
+SCRIPTS = {'wrists': 'check/wrists.py', 'twist': 'check/twist.py', 'overlap': 'check/overlap.py', 'joints': 'check/joints.py', 'sides': 'sides.py'}
 
 
 def main(a):

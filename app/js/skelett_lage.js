@@ -47,13 +47,14 @@ export function machLage(J, knochen) {
   // shoulder blade: rest axes in the chest frame. Elevation of the arm in the source about 33 degrees
   for (const s of ['L', 'R']) { const sg = s === 'L' ? 1 : -1; SCH[s] = { sg, sc: spieg(J.sc, sg), cl: spieg(J.clav_lat, sg), ac: spieg(J.ac, sg), gh: spieg(J.gh, sg), iw: spieg(J.scap.iw, sg), ow: spieg(J.scap.ow, sg), mw: spieg(mix(J.scap.iw, J.scap.ow, .5), sg), n: [-sin(.65) * sg, 0, cos(.65)], quer: [cos(.65) * sg, 0, sin(.65)] }; SCH[s].L = len(sub(SCH[s].cl, SCH[s].sc)) + .0025; }
   const E = J.ell, wand = (p, sg) => { const x = (p[0] * sg - E[5]) / E[2], y = (p[1] - E[0]) / E[3], z = (p[2] - E[1]) / E[4], l = sqrt(x * x + y * y + z * z); return (l - 1) * l / Math.hypot(x / E[2], y / E[3], z / E[4]); };      // height over the wall of the chest, metres
-  const GRAD = PI / 180, HOCH = e => 5.4 + 44.6 * klemm(e / 120, 0, 1.42), E0 = 33;
+  const GRAD = PI / 180, HOCH = e => 5.4 + 44.6 * klemm(e / 150, 0, 1), E0 = 33;
   function schulter(s, qT, pT, G, arm) {
     const S = SCH[s], sg = S.sg, AN = [[S.iw, 'rippe7' + s], [S.mw, 'rippe5' + s], [S.ow, 'rippe3' + s]], T1 = qi(qT), g = qv(T1, sub(G, pT)), u = qv(T1, arm), e = acos(klemm(-u[1], -1, 1)) / GRAD, vor = u[2];
-    // Ludewig et al. 2009, J Bone Joint Surg Am 91:378: upward turn 5.4 -> 50 degrees over 120 of elevation (2.1:1), backward tilt about 21, collar bone rolls back about 30
+    // Ludewig et al. 2009, J Bone Joint Surg Am 91:378: upward turn 5.4 -> 50 degrees up to the end of elevation (39 on average from the hanging arm), backward tilt about 21, collar bone rolls back about 30
     const x = klemm(e / 120, 0, 1.25), auf = (HOCH(e) - HOCH(E0)) * GRAD, kipp = -21 * (x - E0 / 120) * GRAD, innen = 12 * klemm(vor, -.6, 1) * GRAD, q0 = qm(rot([0, 1, 0], -innen * sg), qm(rot(S.n, auf * sg), rot(S.quer, kipp * sg)));
+    const hebt = sm(35, 95, e);      // with the arm raised the measured turn counts more than the distance to the ribs, else the ribs held the blade back (17 instead of 36 degrees at 120)
     const lag = r => qm(exp([r[0], r[1], r[2]]), q0), pkt = (q, p) => add(g, qv(q, sub(p, S.gh)));
-    const f = r => { const q = lag(r), a = pkt(q, S.ac), h = AN.map(([p, rp]) => wand(zurueck(rp, add(pT, qv(qT, pkt(q, p)))), sg) - .018); return [(len(sub(a, S.sc)) - S.L) / .0012, h[0] / (h[0] < 0 ? .003 : .005), h[1] / (h[1] < 0 ? .002 : .008), h[2] / (h[2] < 0 ? .002 : .008), r[0] / .45, r[1] / .45, r[2] / (.18 + .16 * sm(100, 150, e)), ...DACH.map(p => weg(pkt(q, p)))]; };
+    const f = r => { const q = lag(r), a = pkt(q, S.ac), h = AN.map(([p, rp]) => wand(zurueck(rp, add(pT, qv(qT, pkt(q, p)))), sg) - .018); return [(len(sub(a, S.sc)) - S.L) / .0012, h[0] / (h[0] < 0 ? .003 : .005 + .004 * hebt), h[1] / (h[1] < 0 ? .002 : .008 + .0064 * hebt), h[2] / (h[2] < 0 ? .002 : .008 + .0064 * hebt), r[0] / (.45 - .33 * hebt), r[1] / (.45 - .33 * hebt), r[2] / (.18 - .12 * hebt + .06 * sm(100, 150, e)), ...DACH.map(p => weg(pkt(q, p)))]; };
     // with the arm high up the acromion keeps clear of the shaft of the upper arm
     const PF = J.humprofil, um = ein(u), weg = p => { const d = sub(p, g), t = dot(d, um), w = sqrt(max(0, dot(d, d) - t * t)), i = klemm(t / .005, 0, PF.length - 1.001) | 0, R_ = PF[i] + (PF[i + 1] - PF[i]) * (t / .005 - i), a = t < .004 ? len(d) - J.kopf_r[1] : w - R_; return t > PF.length * .005 ? 0 : max(0, .0035 - a) / .003; }, DACH = J.dach.map(p => spieg(p, sg));
     let r = folgt && merk[s] ? merk[s].slice() : [0, 0, 0];

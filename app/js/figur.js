@@ -64,7 +64,7 @@ export async function machFigur({ ton = '#ffffff', hose: hoseFarbe = null, frau 
     for (const r of [null, ...RI]) { let b = -1, be = .17; for (const i of L) { if (r && nor.getX(i) * r[0] + nor.getY(i) * r[1] + nor.getZ(i) * r[2] < .75) continue; const d = Math.hypot(pos.getX(i) - m.x, pos.getY(i) - m.y, pos.getZ(i) - m.z); if (d < be) { be = d; b = i; } } if (b >= 0) orte.add(b); }
     const l = [...orte].map(i => { let bo = 0, bw = -1; for (let j = 0; j < 4; j++) { const w = JW.getComponent(i, j); if (w > bw) { bw = w; bo = JI.getComponent(i, j); } } return { i, bone: bones[bo], n: V().fromBufferAttribute(nor, i), p: V(), nw: V() }; }); anker.push({ l, a: l[0] }); }
   const wert = new Float32Array(50), qa = new T.Quaternion(), qb = new T.Quaternion(); let clip = null, nur = -1;
-  const passt = frau ? angleichen(bones, gel) : null;
+  const passt = frau ? angleichen(bones, gel) : null, schulter = machSchulter(bones, frau);
   const api = {
     root, me, wert, frau, gel, /* joints of the man at rest, for her: the motions are made on him */ anker, clip: null, welle: { uOrt, uStoss, uGlut, uWelle, uKern }, // the skin shows the blow too
     /** the blow at tau seconds after contact; null: none */
@@ -81,7 +81,7 @@ export async function machFigur({ ton = '#ffffff', hose: hoseFarbe = null, frau 
     zeit(t) {
       const c = clip, zy = !!c.kreis, N = c.n; let f = t * c.fps; if (zy) f = ((f % N) + N) % N; else f = Math.min(N - 1.001, Math.max(0, f)); if (passt) api.fest(c); /* joints at rest: her fitting turns them, so they start anew */ const i = Math.floor(f), u = f - i, j = zy ? (i + 1) % N : i + 1, F = c.frei.length;
       for (let b = 0; b < F; b++) { const a = (i * F + b) * 4, e = (j * F + b) * 4, r = c.fr; qa.set(r[a], r[a + 1], r[a + 2], r[a + 3]).normalize(); qb.set(r[e], r[e + 1], r[e + 2], r[e + 3]).normalize(); bones[c.frei[b]].quaternion.slerpQuaternions(qa, qb, u); }
-      const r = c.ro, w = zy && j === 0; bones[0].position.set(r[i * 3] + (r[j * 3] - r[i * 3]) * (w ? 0 : u), r[i * 3 + 1] + (r[j * 3 + 1] - r[i * 3 + 1]) * u, r[i * 3 + 2] + (r[j * 3 + 2] - r[i * 3 + 2]) * (w ? 0 : u)); passt?.();
+      const r = c.ro, w = zy && j === 0; bones[0].position.set(r[i * 3] + (r[j * 3] - r[i * 3]) * (w ? 0 : u), r[i * 3 + 1] + (r[j * 3 + 1] - r[i * 3 + 1]) * u, r[i * 3 + 2] + (r[j * 3 + 2] - r[i * 3 + 2]) * (w ? 0 : u)); passt?.(); schulter?.();
       for (const x of c.d) { x.o.position.set(...[0, 1, 2].map(a => x.p[i * 3 + a] + (x.p[j * 3 + a] - x.p[i * 3 + a]) * u)); qa.fromArray(x.q, i * 4); qb.fromArray(x.q, j * 4); x.o.quaternion.slerpQuaternions(qa, qb, u); if (x.art.an && x.art.o) { root.updateMatrixWorld(true); const h = x.art.o, b = api.knochen(x.art.an, V()); root.worldToLocal(b); x.o.position.set(...h).add(b); } /* hangs on a hand, stays level */ x.o.zeit?.(t, c, i, u); const s = x.art.sicht; if (s) x.o.visible = !(s[0] > 0 && f < s[0] * c.fps - .5) && !(s[1] * c.fps < N - 1.5 && f > s[1] * c.fps + .5); /* a thing that is there only for a part of the clip */ }
     },
     /** values 0..1 for 50 channels (muscle*2 + 0 right / 1 left); nur: only this muscle */
@@ -97,6 +97,11 @@ export async function machFigur({ ton = '#ffffff', hose: hoseFarbe = null, frau 
   return api;
 }
 /** The motions are made on the man. The woman has narrower shoulders, a wider pelvis and other lengths: her trunk and head take the same angles, her hands and feet go to the very places where his are (bar, ball, floor, opponent). Upper and lower limb turn a little for that, elbow and knee keep their side. */
+/** The body was modelled with its arms stretched out: there the deltoid stands 8 cm over the joint. Turned down with the arm it stood out like a pad (shoulders 58 cm wide). The lower the arm, the flatter it lies: only the cross section of the shoulder end changes, no joint moves. Muscles, skin and clothes hang on the same bones and follow. */
+function machSchulter(bones, frau) {
+  const S = globalThis.SCHULTER ?? (frau ? { arm: .84, kappe: .84 } : { arm: .78, kappe: .78 }), nr = n => bones.find(b => b.name.replace(/^m_/, '') === n), d = V(), L = [['Left', 1], ['Right', -1]].map(([s, g]) => ({ g, a: nr(s + 'Arm'), t: nr(s + 'ArmTw'), h: nr(s + 'ShouH') }));
+  return () => { for (const { g, a, t, h } of L) { d.set(g, 0, 0).applyQuaternion(a.quaternion); const e = Math.acos(Math.max(-1, Math.min(1, -d.y))) * 180 / Math.PI, k = sm((110 - e) / 80), q = 1 + (S.arm - 1) * k, c = 1 + (S.kappe - 1) * k; a.scale.set(1, q, q); t.scale.set(1, 1 / q, 1 / q); h.scale.set(c, c, c); } };
+}
 function angleichen(bones, tm) {
   const nr = Object.fromEntries(bones.map((b, i) => [b.name.replace(/^m_/, ''), i])), par = bones.map(b => bones.indexOf(b.parent)), folge = []; while (folge.length < bones.length) bones.forEach((b, i) => { if (!folge.includes(i) && (par[i] < 0 || folge.includes(par[i]))) folge.push(i); });
   const Q = bones.map(() => new T.Quaternion()), PM = bones.map(() => V()), PW = bones.map(() => V()), M = tm.map(x => V().fromArray(x)), W = bones.map(b => b.position.clone()), a = V(), b = V(), c = V(), S0 = V(), E1 = V(), Z = V(), r1 = new T.Quaternion(), r2 = new T.Quaternion(), q = new T.Quaternion(), welt = new T.Quaternion();

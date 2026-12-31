@@ -40,6 +40,7 @@ Free and open source, for games, sport, coaching and education. We do not sell i
 - **This is animation, not medicine.** No diagnosis, no rehab, no training advice.
 - **It is about how a movement runs, not about a perfect body.** Most motions are built by hand. Joint angles are compared with studies for 65 motions only, all others are not compared.
 - **Most muscle values are calculated, not measured.** Every motion shows its label.
+- **The body was checked joint by joint.** [docs/BODY_CHECK.md](docs/BODY_CHECK.md) shows what was wrong, what was repaired and what is still open. No doctor or anatomist has reviewed it.
 - **Want to help?** [FLAGGED.md](FLAGGED.md) lists the motions where plain math found something to look at. Pick one from a sport you know.
 - **Make it better.** Refine any motion with your own AI (AllSports MCP below), or put your own character on the football skeleton in `export/`.
 
@@ -53,6 +54,7 @@ More in [How accurate is it?](#how-accurate-is-it) and [DISCLAIMER.md](DISCLAIME
 - **English and German**: one tap switches the whole app
 - **Sort and filter**: from A to Z, by kind of sport, Olympic sports
 - **Skin, muscles, skeleton**: switchable
+- **180 separate bones**: an adult has 206. The 21 fused bones of the upper skull are one piece here, and the 6 tiny ear bones are missing. Every bone that moves in sport is there ([body check](docs/BODY_CHECK.md))
 - **Joint angles**: arcs and degrees at knee, hip, elbow, shoulder and foot, live with the motion
 - **A traffic light on every motion**, so you always see how solid the muscle values are: 90 Verified, 487 Partly backed, 1,351 Calculated
 - **Sources**: more than 1,457 scientific papers and data sets and more than 800 coaching and federation pages, all listed in [SOURCES.md](SOURCES.md)
@@ -156,7 +158,7 @@ python3 tools/check.py all kniebeuge
 
 Why both numbers and eyes: some forearms were twisted by 280 degrees and every number was green, until a person looked. Now there is a check for it. The math says where to look, it does not say that a motion is good.
 
-It measures bent wrists, wrung forearms, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
+It measures bent wrists, wrung forearms, joints beyond what people can do, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
 
 ### Change the look or the figure
 
