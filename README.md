@@ -9,6 +9,14 @@
 [Watch the film](promo/booca-all-sports.mp4) (90 seconds, with sound, recorded straight from the app)
 
 
+## What's new
+
+- **31 Dec 2026** · Body check: elbows, shoulders, hand bones and feet repaired. New joint limit check, an idea from a comment. 14 motions that crashed open again. [Before and after](docs/BODY_CHECK.md)
+- **30 Dec 2026** · Version 1.1: from 151 to **414 sports**, from 1,351 to **1,928 motions**, in English and German. Put your own 3D model in
+- **29 Dec 2026** · Version 1.0
+
+[Full history](CHANGELOG.md) · Want to be in the next line? Pick a motion from [FLAGGED.md](FLAGGED.md)
+
 Free and open source, for games, sport, coaching and education. We do not sell it. The only thing we ask for: **name Booca** ([booca.org](https://booca.org)). Published by Booca, Inc., USA ([legal notice](https://www.booca.org/impressum)).
 
 ## Gallery
