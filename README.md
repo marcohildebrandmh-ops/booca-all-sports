@@ -97,6 +97,15 @@ Booca comes out of practice, not out of a lab demo. Behind it are more than 500 
 
 That experience shaped this project. It does not mean that the people and institutions we worked with have reviewed or endorsed it.
 
+## How the figure was made
+
+1. **Picture.** We made a reference picture of a muscle figure with an AI image model (OpenAI's gpt-image, used through ElevenLabs).
+2. **3D model.** Meshy AI turned the picture into a 3D model with a first skeleton. The woman was made the same way, with the picture of the man as reference.
+3. **Our own work.** We traced 25 muscle groups per side on the body, so that every one of its 38,755 points knows which muscles it belongs to (for the woman we carried his joints and muscle map over to her body). We extended the skeleton to 66 joints, fixed how the skin bends, and built the motions and the equipment.
+4. **Light.** Each muscle has a value from 0 to 100 in every phase of a motion. The app colours the points of that muscle, the higher the value, the brighter the red.
+
+**Where the values come from** is a separate step and has nothing to do with the 3D model: studies that measured muscles, and where there are none, a calculation. For that calculation we moved a free scientific body model with 416 muscles ([MyoFullBody from myo_sim](https://github.com/MyoHub/myo_sim), running in [MuJoCo](https://mujoco.org)) like our figure and corrected the results with published measurements. That model is **not** in this repo and not the figure you see, only our results are. Its licence (Apache 2.0) allows this.
+
 ## How accurate is it?
 
 We say it openly, because it matters more than a nice picture:
@@ -243,4 +252,4 @@ In a game the credits screen is enough, in a video the description, on a website
 
 ## Thanks
 
-This project stands on the work of others: [three.js](https://threejs.org), [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google, the [CMU motion capture database](http://mocap.cs.cmu.edu), [Blender Studio](https://studio.blender.org) for its free base meshes, [DinoReplicas](https://sketchfab.com/3d-models/free-horse-3d-model-e4ebd72418bb4256b04d0adca6324cdd) for the horse, [MuJoCo](https://mujoco.org) and MyoSuite for the body model we calculate with, the makers of the typefaces Barlow and Archivo, and all researchers listed in [SOURCES.md](SOURCES.md). Every part with its licence: [THIRD_PARTY.md](THIRD_PARTY.md).
+This project stands on the work of others: [three.js](https://threejs.org), [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google, the [CMU motion capture database](http://mocap.cs.cmu.edu), [Blender Studio](https://studio.blender.org) for its free base meshes, [DinoReplicas](https://sketchfab.com/3d-models/free-horse-3d-model-e4ebd72418bb4256b04d0adca6324cdd) for the horse, [MuJoCo](https://mujoco.org) and [myo_sim](https://github.com/MyoHub/myo_sim) for the scientific body model behind our calculated muscle values (used as a tool, not included here), the makers of the typefaces Barlow and Archivo, and all researchers listed in [SOURCES.md](SOURCES.md). Every part with its licence: [THIRD_PARTY.md](THIRD_PARTY.md).

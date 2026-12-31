@@ -16,11 +16,11 @@
 | Karate roundhouse kick | values | Garcia, [Zenodo 25569984](https://zenodo.org/records/25569984) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Squat and lunge | used as a comparison | [Zenodo 19720803](https://zenodo.org/records/19720803) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Segment lengths of the spine | `app/js/skelett_lage.js` | Liebsch, Wilke et al. 2025, [doi 10.1002/jsp2.70052](https://doi.org/10.1002/jsp2.70052) | CC BY |
-| Musculoskeletal model, used for calculating only | not included | MyoFullBody, myo_sim (MuJoCo, OSQP) | Apache 2.0 |
+| Musculoskeletal model, used for calculating only | not included, only our results | MyoFullBody from [myo_sim](https://github.com/MyoHub/myo_sim) (MyoHub), calculated with [MuJoCo](https://mujoco.org) and [OSQP](https://osqp.org) | Apache 2.0 |
 | Bone measurements, used as a ruler only | not included | BodyParts3D, The Database Center for Life Science | CC BY 4.0 |
 | Python packages for AllSports MCP | installed by you, not included | mcp, numpy, scipy; Playwright for pictures | MIT, BSD, BSD, Apache 2.0 |
 
-**Muscle figures (man and woman):** reference pictures generated with ElevenLabs, 3D models generated with Meshy AI, both on paid plans, then reworked: joints, muscle zones, weights, motions. The woman's build was checked against ANSUR II (US Army 2012, public domain); an auxiliary net for her comes from Human Base Meshes, Blender Studio (CC0). Her muscle values come from studies with women where there are any, otherwise from the model with her build.
+**Muscle figures (man and woman):** reference pictures generated through ElevenLabs (image model: OpenAI's gpt-image), 3D models generated with Meshy AI, both on paid plans, then reworked: joints, muscle zones, weights, motions. The woman's build was checked against ANSUR II (US Army 2012, public domain); an auxiliary net for her comes from Human Base Meshes, Blender Studio (CC0). Her muscle values come from studies with women where there are any, otherwise from the model with her build.
 
 **Studies:** only facts such as measured values, angles and times are taken from papers, always with a source. No text, figures or tables are copied. The full list is in SOURCES.md. A few values were read from published diagrams.
 
