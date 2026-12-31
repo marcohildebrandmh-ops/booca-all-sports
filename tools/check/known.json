@@ -1,0 +1,799 @@
+{
+"af_tackle_b": {
+"right hip turns": -62
+},
+"ai_shiho": {
+"right elbow sideways": 25
+},
+"ai_shiho_b": {
+"right knee bends": 160
+},
+"ai_shikko": {
+"left foot up/down": 46,
+"right foot up/down": 46
+},
+"ba_jete": {
+"right hip forward/back": -49
+},
+"ba_pirouette": {
+"left hip turns": 86
+},
+"baseball": {
+"right elbow bends": -22,
+"right elbow sideways": 26
+},
+"bi_anschlag": {
+"right elbow sideways": -36
+},
+"bj_passieren": {
+"left hip forward/back": 153
+},
+"bj_shrimp": {
+"left hip turns": 90,
+"right hip turns": 91
+},
+"bj_triangel": {
+"left knee sideways": -21,
+"right hip turns": 89
+},
+"bk_crossover": {
+"right elbow sideways": -38
+},
+"bk_freiwurf": {
+"left elbow sideways": -22,
+"right elbow bends": -17,
+"right elbow sideways": -25
+},
+"bl_blockieren": {
+"left hip turns": 106,
+"right foot tilts": 52,
+"right hip turns": 87
+},
+"bl_ferse": {
+"right foot up/down": 47,
+"right hip forward/back": 168
+},
+"bl_mantel": {
+"left hip forward/back": 157,
+"right foot tilts": 67,
+"right hip turns": 101
+},
+"bl_platte": {
+"left foot turns": -52,
+"right foot tilts": 56,
+"right foot turns": -60,
+"right foot up/down": 51
+},
+"bl_zehen": {
+"right foot tilts": 58
+},
+"bob_start_b": {
+"left elbow sideways": 23
+},
+"br_babyfreeze": {
+"left hip forward/back": 164,
+"right hip forward/back": 161,
+"right hip turns": 91
+},
+"br_backspin": {
+"right elbow sideways": -24
+},
+"br_footwork": {
+"left foot tilts": -70,
+"left foot up/down": 54,
+"left hip forward/back": 178,
+"left hip turns": -72,
+"right foot tilts": -70,
+"right foot up/down": 53,
+"right hip forward/back": 179,
+"right hip turns": -72
+},
+"br_freeze": {
+"left elbow sideways": -22,
+"right elbow sideways": -24
+},
+"brust": {
+"left knee sideways": 13,
+"right knee sideways": 13
+},
+"bs_kehre": {
+"left elbow sideways": -47,
+"left foot tilts": 59,
+"left hip turns": 132
+},
+"bs_tragen": {
+"left foot up/down": 47,
+"right foot up/down": 47
+},
+"bx_barspin": {
+"left hip forward/back": 156,
+"right hip forward/back": 153
+},
+"bx_bunnyhop": {
+"left hip forward/back": 154,
+"right hip forward/back": 153
+},
+"bx_double": {
+"left hip forward/back": 155
+},
+"bx_manual": {
+"left hip forward/back": 154
+},
+"bx_tabletop": {
+"left hip forward/back": 157
+},
+"ca_esquiva": {
+"left hip forward/back": 156
+},
+"cu_abgabe": {
+"right elbow sideways": -21
+},
+"de_vier": {
+"right hip turns": 100
+},
+"ei_schlag": {
+"left foot turns": -49,
+"right foot turns": -50
+},
+"es_ziel": {
+"right foot tilts": -51,
+"right foot up/down": 60
+},
+"fa_aussen": {
+"left knee sideways": 22
+},
+"fa_drehung": {
+"left knee sideways": 26,
+"right knee sideways": 15
+},
+"fa_rueckschlag": {
+"right elbow sideways": -24
+},
+"fb_volley": {
+"left elbow sideways": -21
+},
+"ff_burpeesprung": {
+"left hip forward/back": 152,
+"right hip forward/back": 152
+},
+"fh_schrubben": {
+"left hip forward/back": 160
+},
+"fit_ballcurl": {
+"left elbow sideways": -36,
+"right elbow sideways": -36
+},
+"fit_band_hipthrust": {
+"left elbow sideways": -21,
+"right elbow sideways": -21
+},
+"fit_bruecke": {
+"left elbow sideways": -25,
+"right elbow sideways": -25
+},
+"fit_bruecke_nah": {
+"left elbow sideways": -25,
+"right elbow sideways": -25
+},
+"fit_bruecke_zwei": {
+"left elbow sideways": -25,
+"right elbow sideways": -25
+},
+"fit_getup": {
+"trunk sideways": 50
+},
+"fit_gleit_curl": {
+"left elbow sideways": -33,
+"right elbow sideways": -33
+},
+"fit_hipthrust_ein": {
+"left elbow sideways": -21,
+"right elbow sideways": -21
+},
+"fit_kb_clean": {
+"right elbow sideways": -25
+},
+"fit_schlingen_curl": {
+"left elbow sideways": -36,
+"right elbow sideways": -36
+},
+"fl_passen": {
+"right elbow sideways": 26
+},
+"fl_schlenzer": {
+"left elbow sideways": -25
+},
+"fm_haende": {
+"right elbow sideways": -34
+},
+"fs_grab": {
+"left hip forward/back": 155,
+"right hip forward/back": 158
+},
+"ft_abrollen": {
+"left elbow bends": -183,
+"left elbow sideways": 51
+},
+"ft_latte": {
+"right knee sideways": 26
+},
+"fu_bogen": {
+"left foot tilts": 53
+},
+"fu_kreuz": {
+"left foot tilts": 56,
+"left knee sideways": -15,
+"right foot tilts": -50
+},
+"fw_schwalbe": {
+"left elbow bends": -122,
+"left elbow sideways": -74
+},
+"fw_uebersteiger_b": {
+"right knee sideways": -18
+},
+"fx_drehschuss": {
+"left knee sideways": -16
+},
+"fz_abstauber": {
+"right elbow sideways": 22
+},
+"fz_diagonal_b": {
+"left foot up/down": 52,
+"right elbow bends": 166,
+"right elbow sideways": -21,
+"right foot up/down": 83
+},
+"fz_flanke_block_b": {
+"right elbow sideways": -24
+},
+"fz_kappen_b": {
+"right elbow sideways": -23
+},
+"fz_schubser": {
+"right elbow bends": -21
+},
+"fz_stellen_b": {
+"right hip turns": -63
+},
+"fz_tw_spreiz_b": {
+"right elbow sideways": 22
+},
+"fz_umkurven_b": {
+"right hip turns": -67
+},
+"gb_wurf": {
+"right elbow sideways": -20
+},
+"golf": {
+"right elbow sideways": -25
+},
+"ho_check": {
+"right foot up/down": 70
+},
+"ho_check_b": {
+"left foot up/down": 58,
+"right foot up/down": 54
+},
+"ho_kurve": {
+"right foot up/down": 52
+},
+"in_slalom": {
+"right foot up/down": 55
+},
+"jj_armhebel": {
+"right elbow sideways": -23
+},
+"jj_armhebel_b": {
+"left hip forward/back": 153,
+"right elbow sideways": -23
+},
+"ju_meditation": {
+"left foot tilts": 62,
+"left foot turns": -50,
+"left hip turns": 86,
+"right foot tilts": 54,
+"right hip turns": 90
+},
+"ju_ogoshi": {
+"right elbow sideways": 62
+},
+"ju_rad": {
+"right hip turns": -64
+},
+"ju_rueckfall": {
+"left foot tilts": 51,
+"left hip forward/back": 155,
+"right foot tilts": 51,
+"right hip forward/back": 155
+},
+"ju_taiotoshi": {
+"right elbow sideways": -54
+},
+"ju_taiotoshi_b": {
+"left elbow sideways": 47
+},
+"ju_tomoe": {
+"left foot tilts": 54,
+"right hip turns": 163
+},
+"ju_tomoe_b": {
+"left elbow sideways": -30,
+"right elbow sideways": -30
+},
+"judorolle": {
+"left foot tilts": -53
+},
+"ka_kumite_b": {
+"right elbow sideways": -21
+},
+"ka_ushiro": {
+"right hip turns": -79
+},
+"keg_anlauf": {
+"left hip forward/back": 151
+},
+"keg_ausfall": {
+"left hip forward/back": 153
+},
+"kf_form": {
+"right hip forward/back": -45
+},
+"kf_stellungen": {
+"right hip turns": 121
+},
+"kf_tantui": {
+"left hip forward/back": -48,
+"right hip forward/back": -48
+},
+"kl_frontal": {
+"right hip forward/back": 153,
+"right hip turns": 91
+},
+"kl_mantle": {
+"right elbow bends": -18,
+"right hip forward/back": 180
+},
+"kl_piaz": {
+"left foot turns": -47,
+"left foot up/down": 51,
+"right foot up/down": 75
+},
+"kl_ueberhang": {
+"left hip turns": -124
+},
+"la_graetsche": {
+"left elbow sideways": -26
+},
+"la_stab": {
+"right elbow sideways": -32
+},
+"ll_zweitakter": {
+"left foot tilts": -50,
+"right foot tilts": -49
+},
+"lx_faceoff": {
+"left hip forward/back": 169
+},
+"mm_doubleleg": {
+"left hip forward/back": 151,
+"right hip forward/back": 152
+},
+"mm_knie": {
+"right elbow sideways": 21
+},
+"mm_sprawl_b": {
+"left hip forward/back": 158
+},
+"mo_kart": {
+"left hip turns": 87
+},
+"mo_motorrad": {
+"head forward/back": -90,
+"left foot turns": -46,
+"right foot turns": -46
+},
+"n2w_elbow": {
+"right elbow sideways": 41
+},
+"n2w_slam_b": {
+"left foot turns": 66,
+"left foot up/down": 57,
+"left hip turns": -81
+},
+"n2w_splash": {
+"left elbow sideways": -21,
+"right elbow sideways": -21
+},
+"ol_sprung": {
+"right hip forward/back": -46
+},
+"pi_bruecke": {
+"left elbow sideways": -39,
+"right elbow sideways": -39
+},
+"pk_aufschwung": {
+"left hip forward/back": 163
+},
+"pk_rolle": {
+"left hip turns": 86
+},
+"po_feuerwehr": {
+"left hip turns": -67
+},
+"po_gemini": {
+"left elbow bends": -189,
+"left elbow sideways": 88,
+"right elbow sideways": -20
+},
+"putt": {
+"right elbow bends": -43,
+"right elbow sideways": -44
+},
+"r103od_wechsel": {
+"left foot up/down": 46,
+"right foot up/down": 46
+},
+"r10rt_aufschlag": {
+"right elbow sideways": -21
+},
+"r11ep_wurf": {
+"right hip forward/back": -51
+},
+"r1fr_sitzen": {
+"left elbow sideways": -21,
+"right elbow sideways": -21
+},
+"r22hu_weit": {
+"right elbow sideways": -23
+},
+"r41li_durch": {
+"left foot up/down": 48,
+"right foot up/down": 46
+},
+"r41li_tief": {
+"left foot up/down": 52,
+"right foot up/down": 54
+},
+"r41sp_schnell": {
+"left hip turns": 87
+},
+"r42cm_klettern": {
+"left hip turns": 92,
+"right hip turns": 93
+},
+"r42ko_bruecke": {
+"trunk forward/back": -104
+},
+"r42ko_kobra": {
+"trunk forward/back": -99
+},
+"r42ko_spagat": {
+"right hip forward/back": -61,
+"trunk forward/back": -89
+},
+"r44ay_rueckvogel_b": {
+"left elbow sideways": -32,
+"right elbow sideways": -36
+},
+"r44gs_einhand": {
+"right elbow sideways": -23
+},
+"r44np_stufen": {
+"left foot turns": -45,
+"right foot turns": -45
+},
+"r4ak_handstand_b": {
+"left hip turns": -70,
+"right hip turns": -70
+},
+"r60ef_start": {
+"left foot up/down": 45,
+"right foot up/down": 49
+},
+"r60sk_anlauf": {
+"left foot turns": -54,
+"left foot up/down": 55
+},
+"r60wa_start": {
+"right foot up/down": -78
+},
+"r61cm_aufschlag": {
+"right elbow sideways": -30
+},
+"r64er_einhaken": {
+"right foot turns": 62
+},
+"r64er_zug": {
+"right foot turns": 63
+},
+"r6bw_abfahrt": {
+"left foot turns": -56,
+"right foot turns": 61,
+"right foot up/down": 117
+},
+"r6bw_bottomturn": {
+"right foot tilts": -48,
+"right foot turns": 61,
+"right foot up/down": 85
+},
+"r6fm_superman": {
+"head forward/back": -82,
+"left foot turns": -46
+},
+"r6hl_sitzstart": {
+"left foot tilts": 71
+},
+"r6hs_mast": {
+"left hip turns": 100,
+"right hip turns": 101
+},
+"r7hi_netz": {
+"left hip turns": 86,
+"right hip turns": 86
+},
+"r7tk_fahne": {
+"right hip forward/back": -56
+},
+"r81hp_dropin": {
+"right foot up/down": 46
+},
+"r81hp_method": {
+"left elbow sideways": -22,
+"right foot up/down": 50
+},
+"r81sj_sprung": {
+"left foot up/down": 47
+},
+"r81sk_sprung": {
+"left foot up/down": 50
+},
+"r81vb_start": {
+"left hip forward/back": 152,
+"right hip forward/back": 153
+},
+"r82mn_kurven": {
+"right hip turns": 87
+},
+"r82sg_links_b": {
+"right foot turns": -55,
+"right hip turns": 95
+},
+"r82vt_backsideair": {
+"right hip turns": 124
+},
+"r83ku_beifahrer": {
+"left foot up/down": 48
+},
+"r83te_stechen": {
+"right elbow sideways": -23
+},
+"raft_hochseite": {
+"left foot tilts": 53,
+"right foot tilts": 51
+},
+"raft_zug": {
+"left elbow bends": 161
+},
+"rb_pass": {
+"right elbow sideways": -55
+},
+"rb_tackle": {
+"left elbow sideways": 33
+},
+"ri_durchdreher": {
+"left elbow sideways": -31
+},
+"ri_sprawl_b": {
+"left hip forward/back": 159
+},
+"rl_bremsen": {
+"left elbow bends": -25,
+"right elbow bends": -26
+},
+"ru_riemen": {
+"left hip forward/back": 170,
+"right hip forward/back": 173
+},
+"ru_skull": {
+"left hip forward/back": 169,
+"right hip forward/back": 169
+},
+"ru_zweier": {
+"left hip forward/back": 169,
+"right hip forward/back": 169
+},
+"ru_zweier_b": {
+"left hip forward/back": 169,
+"right hip forward/back": 169
+},
+"sa_fusshebel": {
+"left hip turns": 121
+},
+"sa_fusshebel_b": {
+"right elbow sideways": -22
+},
+"sa_kniehebel": {
+"right hip turns": 95
+},
+"sa_kniehebel_b": {
+"left elbow sideways": 30
+},
+"sa_wurf": {
+"right elbow sideways": -53
+},
+"sb_boardslide": {
+"right hip turns": 85
+},
+"sb_grab": {
+"left elbow sideways": -45,
+"left foot tilts": 52,
+"right foot up/down": 48
+},
+"schlag": {
+"right elbow sideways": -31
+},
+"se_halse": {
+"left foot tilts": 60,
+"left hip forward/back": 171,
+"right elbow sideways": -45,
+"right hip forward/back": 159
+},
+"se_rollwende": {
+"left foot tilts": 58,
+"left hip forward/back": 153,
+"right elbow sideways": -40,
+"right foot tilts": -56
+},
+"se_trapez": {
+"left hip turns": -64,
+"right foot up/down": 47
+},
+"si_bagger": {
+"right elbow bends": -21,
+"right elbow sideways": -45
+},
+"sj_absprung": {
+"left foot up/down": 47,
+"right foot up/down": 47
+},
+"sj_landung": {
+"left foot up/down": 45,
+"right foot up/down": 47
+},
+"sk_heelflip": {
+"left foot tilts": 68,
+"right foot tilts": -51,
+"right foot turns": -49,
+"right foot up/down": 46
+},
+"sk_kickflip": {
+"right foot tilts": -50,
+"right foot turns": -47
+},
+"sk_ollie": {
+"right foot tilts": -53,
+"right foot turns": -50
+},
+"skel_bremsen": {
+"left elbow bends": -44,
+"left elbow sideways": -46,
+"left hip forward/back": 154,
+"right elbow bends": -43,
+"right elbow sideways": -43,
+"right hip forward/back": 153
+},
+"ski_slalom": {
+"left foot up/down": 49,
+"right foot up/down": 49
+},
+"ski_start": {
+"left foot up/down": 57,
+"right foot up/down": 53
+},
+"sm_reifen": {
+"left elbow sideways": -36,
+"right elbow sideways": -36
+},
+"st_staffel": {
+"left foot up/down": 55,
+"right foot up/down": 73
+},
+"st_staffel_b": {
+"left foot up/down": 50
+},
+"st_start": {
+"left hip turns": 101,
+"right hip turns": 103
+},
+"su_cutback": {
+"right foot tilts": 62,
+"right hip turns": 106
+},
+"sup_aufstehen": {
+"left foot turns": -47,
+"left hip forward/back": 155,
+"right foot turns": -53,
+"right foot up/down": 47,
+"right hip forward/back": 156
+},
+"sup_start": {
+"left foot up/down": 47
+},
+"sw_tauchzug": {
+"left knee sideways": 13,
+"right knee sideways": 13
+},
+"ta_arabesque": {
+"right hip forward/back": -57
+},
+"tak_innen": {
+"left hip turns": 89,
+"right hip turns": 89
+},
+"tn_abstieg": {
+"right hip forward/back": -62
+},
+"tr_cruyff": {
+"left foot tilts": 54
+},
+"tr_doppelsalto": {
+"left elbow sideways": -20,
+"right elbow sideways": -20
+},
+"trikot_b": {
+"left elbow sideways": -21
+},
+"tw_abschlag": {
+"left elbow bends": -15,
+"left elbow sideways": -22
+},
+"tz_anker": {
+"left elbow bends": -31,
+"left elbow sideways": 42
+},
+"tz_halten": {
+"left elbow bends": -30,
+"left elbow sideways": 46
+},
+"tz_start": {
+"left elbow bends": -44,
+"left elbow sideways": 42
+},
+"wk_rolle": {
+"left elbow bends": -61,
+"left elbow sideways": -70
+},
+"wk_wakejump": {
+"right hip turns": 86
+},
+"ws_halse": {
+"left foot up/down": 48
+},
+"yo_rad": {
+"trunk forward/back": -89
+},
+"zk_auf_ruecken": {
+"right elbow bends": -19,
+"right elbow sideways": -23
+},
+"zk_graetsche_foul": {
+"left foot tilts": -49,
+"right foot up/down": 67
+},
+"zk_graetsche_foul_b": {
+"right elbow sideways": -24
+},
+"zk_graetsche_hinten_b": {
+"left elbow sideways": -25
+},
+"zk_graetsche_seite_b": {
+"left elbow sideways": -23
+},
+"zk_graetsche_vorn_b": {
+"left elbow sideways": -25
+},
+"zk_schussblock": {
+"right elbow sideways": 22
+}
+}

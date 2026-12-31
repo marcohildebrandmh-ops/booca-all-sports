@@ -11,6 +11,7 @@
 
 ## What's new
 
+- **31 Dec 2026** · Weightlifting corrected after real photographs, feet that slid or hovered now stand, better wrists. New physics check, and every upload is tested automatically
 - **31 Dec 2026** · Body check: elbows, shoulders, hand bones and feet repaired. New joint limit check, an idea from a comment. 14 motions that crashed open again. [Before and after](docs/BODY_CHECK.md)
 - **30 Dec 2026** · Version 1.1: from 151 to **414 sports**, from 1,351 to **1,928 motions**, in English and German. Put your own 3D model in
 - **29 Dec 2026** · Version 1.0
@@ -166,7 +167,7 @@ python3 tools/check.py all kniebeuge
 
 Why both numbers and eyes: some forearms were twisted by 280 degrees and every number was green, until a person looked. Now there is a check for it. The math says where to look, it does not say that a motion is good.
 
-It measures bent wrists, wrung forearms, joints beyond what people can do, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
+It measures bent wrists, wrung forearms, joints beyond what people can do, hovering feet, wrong falls, missing balance, squeezed skin and bodies or equipment inside each other, for the man and partly for the woman. The examiner is an agent of its own: [motion-examiner](.claude/agents/motion-examiner.md).
 
 ### Change the look or the figure
 

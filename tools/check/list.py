@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 def over(kind, size, text):
     """more than an athlete can do? A knee stretches with up to about 1,700 degrees a second in a kick, an elbow with about 2,500 in a throw, and a foot stops at once when it meets the ground or a ball"""
-    if 'locked' in kind or 'changes its speed' in text or 'leaves with' in text:
+    if 'locked' in kind or 'changes its speed' in text or 'leaves with' in text or 'no free fall' in kind:   # the fall is measured by physics.py
         return False
     if 'snaps' in kind:
         return size > (30 if 'knee' in kind else 42)
@@ -42,6 +42,8 @@ def faults(r):
     for n, joint, side, deg, sec, share in r.get('joints', []):
         if share >= 10:
             o.append((2 + share / 40, f'{side} {joint} {deg} degrees'.strip() + f' at {sec:.2f} s, beyond the limit for {share} % of the time'))
+    for n, kind, sec, size, text in r.get('physics', []):
+        o.append((2 + min(3, size / 15), text))
     for t in r['twist']:
         if t[1] == 'wrung':
             o.append((20, f'{t[2]} wrung the wrong way round, {t[3]} degrees at {t[4]:.2f} s'))
@@ -64,7 +66,7 @@ def main():
         sports.setdefault(en['sports'].get(data[k]['sport'], data[k]['sport']), []).append((s, k, f))
     print(f'''# Flagged motions
 
-Plain math looked at all {len(R):,} motions: sliding feet, joints that snap, bent wrists, wrung forearms, elbows, knees, hips and feet beyond what people can do, squeezed skin, bodies inside each other. **{len(L)} motions in {len(sports)} sports have at least one place worth a look.** {len(R) - len(L):,} have none.
+Plain math looked at all {len(R):,} motions: sliding feet, joints that snap, bent wrists, wrung forearms, elbows, knees, hips and feet beyond what people can do, hovering, falling and balance, squeezed skin, bodies inside each other. **{len(L)} motions in {len(sports)} sports have at least one place worth a look.** {len(R) - len(L):,} have none.
 
 **A flag is a question, not a verdict.** Some of these are right: a foot may slide in a dance, a palm that carries weight bends far back, somebody hanging on a rope or a parachute does not fall like a free body. That is where somebody has to know the sport, and that is where you come in. {'Only a wrung forearm is always a fault, those come first.' if any('wrung' in q for _, _, f in L for _, q in f) else 'Only a wrung forearm is always a fault, and there is none left.'}
 

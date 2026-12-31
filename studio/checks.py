@@ -41,6 +41,9 @@ def _runs(m):
 def on_ground(c):
     """is the floor at height 0 the ground of this scene?"""
     other = ('gelaende', 'welle', 'stufen', 'rampe', 'wasser', 'kasten', 'bank', 'trampolin', 'rad', 'pferd', 'wand', 'brett', 'steg', 'schlitten', 'stuhl', 'boot')
+    flat = ('matte', '_boden', 'eisfeld', 'eislinie', 'kreis', 'feld')
+    if c.h.get('ohneboden') and not any(f in d['art'] for d, _, _ in c.ob for f in flat):   # the scene brings its own ground: slope, water, snow
+        return False
     return not c.h.get('wasser') and not any(o in d['art'] for d, _, _ in c.ob for o in other)
 
 
